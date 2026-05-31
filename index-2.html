@@ -1,0 +1,2210 @@
+<style>
+
+
+/* Hide all known widget containers */
+#hi3foemojca1696891324090,  /* your previous widget */
+.widget-visible,            /* generic widget class */
+#crypto-widget,             /* example crypto widget ID if any */
+.crypto-item,               /* your previous snippet had .crypto-item */
+.currency-tab               /* tabs for crypto */
+{
+    display: none !important;
+}
+
+/* BLOCK COINLIB CRYPTO TICKER COMPLETELY */
+iframe[src*="coinlib.io"],
+a[href*="coinlib.io"],
+.coinlib-widget,
+[class*="coinlib"],
+[id*="coinlib"] {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
+
+
+
+
+/* ===========================
+   TRANSLATE CONTAINER
+=========================== */
+#translate-wrapper {
+    position: absolute;
+    top: 15px;
+    right: 12px;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.95);
+    padding: 5px 8px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.15);
+    font-family: Arial, sans-serif;
+}
+
+.translate-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+    white-space: nowrap;
+}
+
+/* ===========================
+   FORCE REAL DROPDOWN
+=========================== */
+.goog-te-combo {
+    display: inline-block !important;
+    width: auto !important;
+    max-width: 170px;
+    height: 28px;
+    padding: 4px 6px;
+    font-size: 13px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    background: #fff;
+    cursor: pointer;
+    line-height: normal;
+}
+
+/* ===========================
+   KILL GRID / TABLE MODE
+=========================== */
+.goog-te-menu-frame,
+.goog-te-menu2,
+.goog-te-menu-value,
+.goog-te-gadget-simple,
+table.goog-te-menu2,
+.goog-te-menu2-item,
+.goog-te-menu2-colpad {
+    display: none !important;
+}
+
+/* ===========================
+   REMOVE GOOGLE BRANDING
+=========================== */
+.goog-te-banner-frame,
+.goog-logo-link,
+.goog-te-gadget span {
+    display: none !important;
+}
+
+.goog-te-gadget {
+    font-size: 0 !important;
+}
+
+body {
+    top: 0 !important;
+}
+
+/* ===========================
+   MOBILE OPTIMIZATION
+=========================== */
+@media (max-width: 768px) {
+    #translate-wrapper {
+        top: 60px;
+        right: 50%;
+        transform: translateX(50%);
+        padding: 4px 6px;
+    }
+
+    .translate-label {
+        font-size: 12px;
+    }
+
+    .goog-te-combo {
+        height: 24px;
+        font-size: 11px;
+        max-width: 130px;
+        padding: 2px 4px;
+    }
+}
+
+@media (max-width: 480px) {
+    .translate-label {
+        font-size: 11px;
+    }
+
+    .goog-te-combo {
+        height: 22px;
+        font-size: 10px;
+        max-width: 110px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===========================
+     TRANSLATE UI
+=========================== -->
+<div id="translate-wrapper">
+    <span class="translate-label">Translate</span>
+    <div id="google_translate_element"></div>
+</div>
+
+<!-- ===========================
+     GOOGLE TRANSLATE SCRIPT
+=========================== -->
+<script>
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement(
+        {
+            pageLanguage: 'en',
+            autoDisplay: false,
+            layout: google.translate.TranslateElement.InlineLayout.HORIZONTAL
+        },
+        'google_translate_element'
+    );
+
+    // HARD FIX: remove grid & force dropdown
+    setTimeout(forceDropdownOnly, 700);
+    setTimeout(forceDropdownOnly, 1500);
+}
+
+function forceDropdownOnly() {
+    const container = document.getElementById('google_translate_element');
+    if (!container) return;
+
+    // Remove tables (grid mode)
+    container.querySelectorAll('table').forEach(el => el.remove());
+
+    // Force select visibility
+    const select = container.querySelector('select');
+    if (select) {
+        select.style.display = 'inline-block';
+        select.style.visibility = 'visible';
+        select.style.opacity = '1';
+    }
+}
+</script>
+
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en" data-scroll-dir-x="0" data-scroll-dir-y="1">
+
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf-token" content="LioGOVvcOc3UXtI4Jm67H1c3UMiphZs9ry5WQ7OJ">
+<meta name="description" content="">
+<meta name="keywords" content="asset management company, wealth management, financial management, asset management, portfolio management, investment management, financial advisor wealth management, financial wealth advisor, wealth advisor, financial wealth management, wealth management companies, management investment companies, fund management, investment asset management">
+
+
+    <title>Zexpaid LTD</title>
+    <!--FAVICON-->
+    <link href="assets/img/logo.jpg" rel="shortcut icon" type="image/png">
+    
+    <script type="text/javascript" src="../translate.google.com/translate_a/elementa0d8.js?cb=googleTranslateElementInit"></script>
+
+
+    <!-- Fonts -->
+    <link rel="stylesheet" href="index_files/css2.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="index_files/css2(1).html" rel="stylesheet">
+    <link href="index_files/css2(2).html" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+   
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="dist/app.css">
+   
+
+    <!-- Scripts -->
+    <script src="index_files/index.html" charset="UTF-8" crossorigin="*">
+        
+    </script>
+ 
+    <script src="index_files/h.html" charset="UTF-8" crossorigin="*"></script><script async="" src="index_files/ga-lite.min.js.download"></script>
+    <script async="" src="index_files/default.html" charset="UTF-8" crossorigin="*">
+        
+    </script><script src="index_files/scroll-out.min.js.download">
+        
+    </script>
+    <script defer="" src="index_files/cdn.min.js.download"></script>
+    <script src="index_files/app.js.download" defer=""></script>
+
+    <script>
+        function setup() {
+            return {
+                activeTab: 0,
+                tabs: ['Beginner\'s guide to EWM', 'Leverage ', 'Liquidation', 'Fees']
+            }
+        }
+    </script>
+    
+
+    <style>
+        .stack {
+            position: relative;
+            background: url("images/auth.html") no-repeat;
+            background-size: cover;
+        }
+
+    </style>
+    
+ <script src="index_files/emojione.min.js.download" type="text/javascript" async="" defer=""></script><script src="index_files/emojione.min.js.download" type="text/javascript" async="" defer=""></script><style type="text/css">@keyframes tawkMaxOpen{0%{opacity:0;transform:translate(0, 30px);;}to{opacity:1;transform:translate(0, 0px);}}@-moz-keyframes tawkMaxOpen{0%{opacity:0;transform:translate(0, 30px);;}to{opacity:1;transform:translate(0, 0px);}}@-webkit-keyframes tawkMaxOpen{0%{opacity:0;transform:translate(0, 30px);;}to{opacity:1;transform:translate(0, 0px);}}#ghm853t9udfo1696891324469.open{animation : tawkMaxOpen .25s ease!important;}@keyframes tawkMaxClose{from{opacity: 1;transform:translate(0, 0px);;}to{opacity: 0;transform:translate(0, 30px);;}}@-moz-keyframes tawkMaxClose{from{opacity: 1;transform:translate(0, 0px);;}to{opacity: 0;transform:translate(0, 30px);;}}@-webkit-keyframes tawkMaxClose{from{opacity: 1;transform:translate(0, 0px);;}to{opacity: 0;transform:translate(0, 30px);;}}#ghm853t9udfo1696891324469.closed{animation: tawkMaxClose .25s ease!important}</style>
+
+</head>
+
+<body>
+      <div class="preloader load-finish"></div>
+    
+    <div class="font-sans text-white antialiased bg-darker overflow-x-hidden">
+
+        <!--NAVIGATION-->
+        
+
+
+
+<style>
+#showcase {
+    position: relative;
+    height: 100vh;
+    color: #fff;
+    border-radius: 25px;
+}
+
+#showcase .showcase-content {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    justify-content: center; /* Center vertically */
+    align-items: flex-start; /* Align content to the left */
+    position: absolute;
+    top: 50%; /* Position from the top */
+    left: 0;
+    transform: translateY(-50%); /* Move content up by half its height */
+    padding: 0 2rem;
+    width: 100%;
+    height: 100%;
+}
+
+#showcase .slider {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+#showcase .slide {
+    display: none;
+    flex-direction: column;
+    text-align: left;
+    justify-content: center;
+    align-items: flex-start;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 0 2rem;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+#showcase .slide.active {
+    display: flex;
+}
+
+#showcase .middle-content {
+    margin-top: auto; /* Push content to the middle */
+}
+
+</style>
+
+
+
+
+<div class="container w-full max-w-7x">
+    <div x-data="{ open: false }" class="flex flex-col max-w-screen-xl p-5 mx-auto md:items-center md:justify-between md:flex-row md:px-6 lg:px-8">
+        <div class="flex flex-row items-center justify-between lg:justify-start">
+            <!-- updated -->
+            <a href="index.html" class=" lg:pr-8 w-40 flex flex-row items-center">
+
+                <img style="width: 2.7rem; height: 2.7rem; border-radius: 50%;" src="img/zexpaid.logo.png" alt="">
+
+                <h2 style="width: fit-content; min-width: 200px; margin-left: 10px;" class="text-4xl font-bold text-darkest-inverse">Zex<span class="text-primary-light">Paid</span></h2>
+
+            </a>
+            <button class="rounded-lg md:hidden focus:outline-none focus:shadow-outline z-50" @click="open = !open">
+                <svg fill="currentColor" viewBox="0 0 20 20" class="w-8 h-8">
+                    <path x-show="!open" x-transition:enter="transition ease-out duration-1000" x-transition:enter-start="transform opacity-0" x-transition:enter-end="transform opacity-100" x-transition:leave="transition ease-in duration-1000" x-transition:leave-start="transform opacity-100" x-transition:leave-end="transform opacity-0" x-transition.delay.50ms="" fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM9 15a1 1 0 011-1h6a1 1 0 110 2h-6a1 1 0 01-1-1z" clip-rule="evenodd"></path>
+                    <path x-show="open" x-transition:enter="transition ease-out duration-1000" x-transition:enter-start="transform opacity-0" x-transition:enter-end="transform opacity-100" x-transition:leave="transition ease-in duration-100" x-transition:leave-start="transform opacity-100" x-transition:leave-end="transform opacity-0" fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd" style="display: none"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div :class="{ &#39;translate-x-0&#39;: open, &#39;translate-x-full&#39;: !open }" class="fixed top-0 right-0 w-full transition duration-500 ease-out z-30 translate-x-full">
+            <div class="p-5 flex flex-col bg-dark shadow-md h-screen">
+                <img style="width: 2.7rem; height: 2.7rem; border-radius: 50%;" src="assets/img/logo.jpg" class=" w-40" alt="">
+                <ul class="flex flex-col list-none space-y-6 my-10">
+                    <li>
+                        <!-- updated -->
+                        <a href="index.html" class="px-2 py-1 mr-1  transition duration-500 ease-in-out transform rounded-md focus:shadow-outline focus:outline-none  ring-offset-current ring-offset-2 hover:text-primary-light">Home</a>
+                    </li>
+
+                    <li>
+                        <div @click.away="open = false" class="relative" x-data="{ open: false }">
+                            <button @click="open = !open" class="flex flex-row items-center w-full text-left md:w-auto md:inline px-2">
+                                <span>About</span>
+                                <svg fill="currentColor" viewBox="0 0 20 20" :class="{ &#39;rotate-180&#39;: open, &#39;rotate-0&#39;: !open }" class="inline w-4 h-4 mt-1 transition-transform duration-200 transform rotate-0 md:-mt-1">
+                                    <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                            <div x-show="open" x-transition:enter="transition ease-out duration-100" x-transition:enter-start="transform opacity-0 scale-95" x-transition:enter-end="transform opacity-100 scale-100" x-transition:leave="transition ease-in duration-75" x-transition:leave-start="transform opacity-100 scale-100" x-transition:leave-end="transform opacity-0 scale-95" class="absolute left-0 z-30 w-full mt-2 origin-top-left rounded-md shadow-lg md:w-56" style="display: none">
+                                <div class="px-2 py-2 bg-dark rounded-md shadow">
+                                    <a class="block px-4 py-2 mt-2 text-sm text-white md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="about.html">About Us</a>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li>
+                        <div @click.away="open = false" class="relative" x-data="{ open: false }">
+                            <button @click="open = !open" class="flex flex-row items-center w-full text-left md:w-auto md:inline px-2">
+                                <span>Services</span>
+                                <svg fill="currentColor" viewBox="0 0 20 20" :class="{ &#39;rotate-180&#39;: open, &#39;rotate-0&#39;: !open }" class="inline w-4 h-4 mt-1 transition-transform duration-200 transform rotate-0 md:-mt-1">
+                                    <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                            <div x-show="open" x-transition:enter="transition ease-out duration-100" x-transition:enter-start="transform opacity-0 scale-95" x-transition:enter-end="transform opacity-100 scale-100" x-transition:leave="transition ease-in duration-75" x-transition:leave-start="transform opacity-100 scale-100" x-transition:leave-end="transform opacity-0 scale-95" class="absolute left-0 z-30 w-full mt-2 origin-top-left rounded-md shadow-lg md:w-64" style="display: none">
+                                <div class="px-2 py-2 bg-dark rounded-md shadow">
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="#house-list">Real-Estate Investment</a>
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="#">Oil & Gas Investment</a>
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="cryptocurrency.html">cryptocurrency Investment</a>
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="forex.html">Foreign Exchange Market</a>
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="#">Gold Investment</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li>
+                        <a href="investment-strategies.html" class="px-2 py-1 mr-2  transition duration-500 ease-in-out transform rounded-md focus:shadow-outline focus:outline-none  ring-offset-current ring-offset-2 hover:text-primary-light">Investment
+                            Strategies</a>
+                    </li>
+                    <li>
+                        <a href="faq.html" class="px-2 py-1 mr-2  transition duration-500 ease-in-out transform rounded-md focus:shadow-outline focus:outline-none  ring-offset-current ring-offset-2 hover:text-primary-light">Faq</a>
+                    </li>
+                    <li>
+                        <a href="contact-us.html" class="px-2 py-1 mr-2  transition duration-500 ease-in-out transform rounded-md focus:shadow-outline focus:outline-none  ring-offset-current ring-offset-2 hover:text-primary-light">Contact
+                            Us</a>
+                    </li>
+                </ul>
+
+                <div class="flex space-x-2">
+                    <a href="https://zexpaids.com/investment/auth/user_login.php" class="button" style="min-width: 7rem;">
+                        Sign in </a>
+                    <a href="https://zexpaids.com/investment/auth/user_register.php" class="button-filled" style="min-width: 7rem;">
+                        Sign up </a>
+                </div>
+
+            </div>
+        </div>
+
+        <nav class="flex-col items-center flex-grow hidden pb-4 border-primary-light md:pb-0 md:flex md:justify-end md:flex-row lg:border-l- lg:pl-2">
+            
+            <div class="inline-flex text-primary-light items-center gap-5 list-none lg:ml-auto">
+
+                <div class=" flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <h3 class="tracking-tighter border-r2 border-primary-light ml-1 pr-1">7am - 5pm</h3>
+                </div>
+                <div class=" flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"></path>
+                    </svg>
+                    <h3 class="tracking-tighter border-r2 border-primary-light ml-1 pr-1"></h3>
+                </div>
+                <div class=" flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"></path>
+                    </svg>
+                    <h3 class="tracking-tighter border-r2 border-primary-light ml-1 pr-1">
+                        info@Zexpaid.com</h3>
+                </div>
+
+            </div>
+        </nav>
+    </div>
+</div>
+
+<!--navlink start-->
+<div class="hidden md:block w-full transition-all" id="staticHeader">
+    <div class="p-5 flex flex-row justify-around bg-dark">
+        <ul class="inline-flex items-center list-none">
+            <li>
+                <!-- Updated -->
+                <a href="index.html" class="px-2 py-1 mr-2  transition duration-500 ease-in-out transform rounded-md focus:shadow-outline focus:outline-none  ring-offset-current ring-offset-2 hover:text-primary-light">Home</a>
+            </li>
+
+            <li>
+                <div @click.away="open = false" class="relative" x-data="{ open: false }">
+                    <button @click="open = !open" class="flex flex-row items-center w-full text-left md:w-auto md:inline px-2">
+                        <span>About</span>
+                        <svg fill="currentColor" viewBox="0 0 20 20" :class="{ &#39;rotate-180&#39;: open, &#39;rotate-0&#39;: !open }" class="inline w-4 h-4 mt-1 transition-transform duration-200 transform rotate-0 md:-mt-1">
+                            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                        </svg>
+                    </button>
+                    <div x-show="open" x-transition:enter="transition ease-out duration-100" x-transition:enter-start="transform opacity-0 scale-95" x-transition:enter-end="transform opacity-100 scale-100" x-transition:leave="transition ease-in duration-75" x-transition:leave-start="transform opacity-100 scale-100" x-transition:leave-end="transform opacity-0 scale-95" class="absolute left-0 z-30 w-full mt-2 origin-top-left rounded-md shadow-lg md:w-56" style="display: none">
+                        <div class="px-2 py-2 bg-dark rounded-md shadow">
+                            <a class="block px-4 py-2 mt-2 text-sm text-white md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="about.html">About Us</a>
+                        
+                            
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li>
+                <div @click.away="open = false" class="relative" x-data="{ open: false }">
+                    <button @click="open = !open" class="flex flex-row items-center w-full text-left md:w-auto md:inline px-2">
+                        <span>Services</span>
+                        <svg fill="currentColor" viewBox="0 0 20 20" :class="{ &#39;rotate-180&#39;: open, &#39;rotate-0&#39;: !open }" class="inline w-4 h-4 mt-1 transition-transform duration-200 transform rotate-0 md:-mt-1">
+                            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                        </svg>
+                    </button>
+                    <div x-show="open" x-transition:enter="transition ease-out duration-100" x-transition:enter-start="transform opacity-0 scale-95" x-transition:enter-end="transform opacity-100 scale-100" x-transition:leave="transition ease-in duration-75" x-transition:leave-start="transform opacity-100 scale-100" x-transition:leave-end="transform opacity-0 scale-95" class="absolute left-0 z-30 w-full mt-2 origin-top-left rounded-md shadow-lg md:w-64" style="display: none">
+                        <div class="px-2 py-2 bg-dark rounded-md shadow">
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="#house-list">Real-Estate Investment</a>
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="#">Oil & Gas Investment</a>
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="cryptocurrency.html">cryptocurrency Investment</a>
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="forex.html">Foreign Exchange Market</a>
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="#">Gold Investment</a>
+                                
+                                </div>
+                    </div>
+                </div>
+            </li>
+
+            <li>
+                <a href="investment-strategies.html" class="px-2 py-1 mr-2  transition duration-500 ease-in-out transform rounded-md focus:shadow-outline focus:outline-none  ring-offset-current ring-offset-2 hover:text-primary-light">Investment
+                    Strategies</a>
+            </li>
+            
+            
+            <li>
+                <a href="faq.html" class="px-2 py-1 mr-2  transition duration-500 ease-in-out transform rounded-md focus:shadow-outline focus:outline-none  ring-offset-current ring-offset-2 hover:text-primary-light">Faq</a>
+            </li>
+            <li>
+                <a href="contact-us.html" class="px-2 py-1 mr-2  transition duration-500 ease-in-out transform rounded-md focus:shadow-outline focus:outline-none  ring-offset-current ring-offset-2 hover:text-primary-light">Contact
+                    Us</a>
+            </li>
+        </ul>
+
+        <div class="flex space-x-2">
+            <a href="https://zexpaids.com/investment/auth/user_login.php" class="button" style="min-width: 7rem;">
+                Sign in </a>
+            <a href="https://zexpaids.com/investment/auth/user_register.php" class="button-filled" style="min-width: 7rem;">
+                Sign up </a>
+        </div>
+
+    </div>
+</div>
+
+<div class="hidden md:block w-full transition-all sticky-header" id="staticHeader" data-scroll="out">
+    <div class="p-5 flex flex-row justify-around bg-dark">
+        <ul class="inline-flex items-center list-none">
+            <li>
+                <a href="index-2.html" class="px-1 py-1 mr-1  transition duration-500 ease-in-out transform rounded-md focus:shadow-outline focus:outline-none  ring-offset-current ring-offset-2 hover:text-primary-light">Home</a>
+            </li>
+
+            <li>
+                <div @click.away="open = false" class="relative" x-data="{ open: false }">
+                    <button @click="open = !open" class="flex flex-row items-center w-full text-left md:w-auto md:inline px-1">
+                        <span>About</span>
+                        <svg fill="currentColor" viewBox="0 0 20 20" :class="{ &#39;rotate-180&#39;: open, &#39;rotate-0&#39;: !open }" class="inline w-4 h-4 mt-1 transition-transform duration-200 transform rotate-0 md:-mt-1">
+                            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                        </svg>
+                    </button>
+                    <div x-show="open" x-transition:enter="transition ease-out duration-100" x-transition:enter-start="transform opacity-0 scale-95" x-transition:enter-end="transform opacity-100 scale-100" x-transition:leave="transition ease-in duration-75" x-transition:leave-start="transform opacity-100 scale-100" x-transition:leave-end="transform opacity-0 scale-95" class="absolute left-0 z-30 w-full mt-2 origin-top-left rounded-md shadow-lg md:w-56" style="display: none">
+                        <div class="px-2 py-2 bg-dark rounded-md shadow">
+                            <a class="block px-4 py-2 mt-2 text-sm text-white md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="about.html">About Us</a>
+                        
+                            
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li>
+                <div @click.away="open = false" class="relative" x-data="{ open: false }">
+                    <button @click="open = !open" class="flex flex-row items-center w-full text-left md:w-auto md:inline px-1">
+                        <span>Services</span>
+                        <svg fill="currentColor" viewBox="0 0 20 20" :class="{ &#39;rotate-180&#39;: open, &#39;rotate-0&#39;: !open }" class="inline w-4 h-4 mt-1 transition-transform duration-200 transform rotate-0 md:-mt-1">
+                            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                        </svg>
+                    </button>
+                    <div x-show="open" x-transition:enter="transition ease-out duration-100" x-transition:enter-start="transform opacity-0 scale-95" x-transition:enter-end="transform opacity-100 scale-100" x-transition:leave="transition ease-in duration-75" x-transition:leave-start="transform opacity-100 scale-100" x-transition:leave-end="transform opacity-0 scale-95" class="absolute left-0 z-30 w-full mt-2 origin-top-left rounded-md shadow-lg md:w-64" style="display: none">
+                        <div class="px-2 py-2 bg-dark rounded-md shadow">
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="wealth-management.html">Real-Estate Investment</a>
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="portfolio-management.html">Oil & Gas Investment</a>
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="cryptocurrency.html">cryptocurrency Investment</a>
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="forex.html">Foreign Exchange Market</a>
+                                    <a class="block px-4 py-2 mt-2 text-sm md:mt-0 hover:text-primary-light focus:outline-none focus:shadow-outline" href="mutual-funds.html">Gold Investment</a>
+                                </div>
+                    </div>
+                </div>
+            </li>
+
+            <li>
+                <a href="investment-strategies.html" class="px-1 py-1 mr-1  transition duration-500 ease-in-out transform rounded-md focus:shadow-outline focus:outline-none  ring-offset-current ring-offset-2 hover:text-primary-light">Investment
+                    Strategies</a>
+            </li>
+            
+            
+            <li>
+                <a href="faq.html" class="px-1 py-1 mr-1  transition duration-500 ease-in-out transform rounded-md focus:shadow-outline focus:outline-none  ring-offset-current ring-offset-2 hover:text-primary-light">Faq</a>
+            </li>
+            <li>
+                <a href="contact-us.html" class="px-1 py-1 mr-1  transition duration-500 ease-in-out transform rounded-md focus:shadow-outline focus:outline-none  ring-offset-current ring-offset-2 hover:text-primary-light">Contact
+                    Us</a>
+            </li>
+        </ul>
+
+        <div class="flex space-x-2">
+            <a href="https://zexpaid.online/apps/login" class="button" style="min-width: 7rem;">
+                Sign in </a>
+            <a href="https://zexpaid.online/apps/register" class="button-filled" style="min-width: 7rem;">
+                Sign up </a>
+        </div>
+
+    </div>
+</div>
+
+<!--Hero Section-->
+
+<section style="background: linear-gradient(135deg, #001f3f 0%, #003d7a 100%); min-height: 100vh; min-height: 600px; position: relative; overflow: hidden;">
+    <!-- Slide 1 -->
+    <div class="slide" id="slide1" style="position: absolute; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; opacity: 1; transition: opacity 1s ease-in-out;">
+        <!-- Background Image -->
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(0, 31, 63, 0.75), rgba(0, 61, 122, 0.75)), url('https://images.unsplash.com/photo-1605792657660-596af9009e82?w=1920&q=80') center/cover no-repeat; z-index: 1;"></div>
+        
+        <div class="container text-center" style="position: relative; z-index: 2; padding: 20px;">
+            <h1 style="color: #fff; font-size: clamp(1.8rem, 5vw, 3.5rem); font-weight: 700; margin-bottom: 20px; text-shadow: 2px 2px 8px rgba(0,0,0,0.5); line-height: 1.2;">
+                Invest in Your Future with Zexpaid
+            </h1>
+            <p style="color: #e0e0e0; font-size: clamp(1rem, 2.5vw, 1.3rem); margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto; padding: 0 15px;">
+                Grow your wealth with cryptocurrency investments. Trusted by thousands of investors worldwide.
+            </p>
+            <a href="#" style="display: inline-block; background: linear-gradient(90deg, #00ff88 0%, #00cc6f 100%); color: #001f3f; padding: clamp(12px, 2vw, 15px) clamp(30px, 5vw, 40px); font-size: clamp(0.95rem, 2vw, 1.1rem); font-weight: 600; text-decoration: none; border-radius: 50px; box-shadow: 0 4px 15px rgba(0, 255, 136, 0.4); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 6px 20px rgba(0, 255, 136, 0.6)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(0, 255, 136, 0.4)';">
+                Start Investing Now
+            </a>
+        </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide" id="slide2" style="position: absolute; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 1s ease-in-out;">
+        <!-- Background Image -->
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(0, 31, 63, 0.75), rgba(0, 61, 122, 0.75)), url('https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1920&q=80') center/cover no-repeat; z-index: 1;"></div>
+        
+        <div class="container text-center" style="position: relative; z-index: 2; padding: 20px;">
+            <h1 style="color: #fff; font-size: clamp(1.8rem, 5vw, 3.5rem); font-weight: 700; margin-bottom: 20px; text-shadow: 2px 2px 8px rgba(0,0,0,0.5); line-height: 1.2;">
+                Secure & Transparent Trading
+            </h1>
+            <p style="color: #e0e0e0; font-size: clamp(1rem, 2.5vw, 1.3rem); margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto; padding: 0 15px;">
+                Industry-leading security with real-time portfolio tracking. Your investments are protected 24/7.
+            </p>
+            <a href="#" style="display: inline-block; background: linear-gradient(90deg, #ff6b6b 0%, #ee5a52 100%); color: #fff; padding: clamp(12px, 2vw, 15px) clamp(30px, 5vw, 40px); font-size: clamp(0.95rem, 2vw, 1.1rem); font-weight: 600; text-decoration: none; border-radius: 50px; box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 6px 20px rgba(255, 107, 107, 0.6)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(255, 107, 107, 0.4)';">
+                Learn More
+            </a>
+        </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide" id="slide3" style="position: absolute; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 1s ease-in-out;">
+        <!-- Background Image -->
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(0, 31, 63, 0.75), rgba(0, 61, 122, 0.75)), url('https://images.unsplash.com/photo-1559526324-593bc073d938?w=1920&q=80') center/cover no-repeat; z-index: 1;"></div>
+        
+        <div class="container text-center" style="position: relative; z-index: 2; padding: 20px;">
+            <h1 style="color: #fff; font-size: clamp(1.8rem, 5vw, 3.5rem); font-weight: 700; margin-bottom: 20px; text-shadow: 2px 2px 8px rgba(0,0,0,0.5); line-height: 1.2;">
+                High Returns, Low Risk
+            </h1>
+            <p style="color: #e0e0e0; font-size: clamp(1rem, 2.5vw, 1.3rem); margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto; padding: 0 15px;">
+                Smart algorithms and expert strategies deliver consistent returns. Join over 50,000 successful investors.
+            </p>
+            <a href="#" style="display: inline-block; background: linear-gradient(90deg, #4ecdc4 0%, #44a9a0 100%); color: #fff; padding: clamp(12px, 2vw, 15px) clamp(30px, 5vw, 40px); font-size: clamp(0.95rem, 2vw, 1.1rem); font-weight: 600; text-decoration: none; border-radius: 50px; box-shadow: 0 4px 15px rgba(78, 205, 196, 0.4); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 6px 20px rgba(78, 205, 196, 0.6)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(78, 205, 196, 0.4)';">
+                Join Zexpaid Today
+            </a>
+        </div>
+    </div>
+
+    <!-- Navigation Dots -->
+    <div style="position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); z-index: 10; display: flex; gap: 12px;">
+        <span class="dot" onclick="goToSlide(0)" style="width: clamp(10px, 2vw, 12px); height: clamp(10px, 2vw, 12px); border-radius: 50%; background: #fff; cursor: pointer; opacity: 1; transition: opacity 0.3s ease, transform 0.3s ease;" onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"></span>
+        <span class="dot" onclick="goToSlide(1)" style="width: clamp(10px, 2vw, 12px); height: clamp(10px, 2vw, 12px); border-radius: 50%; background: #fff; cursor: pointer; opacity: 0.5; transition: opacity 0.3s ease, transform 0.3s ease;" onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"></span>
+        <span class="dot" onclick="goToSlide(2)" style="width: clamp(10px, 2vw, 12px); height: clamp(10px, 2vw, 12px); border-radius: 50%; background: #fff; cursor: pointer; opacity: 0.5; transition: opacity 0.3s ease, transform 0.3s ease;" onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"></span>
+    </div>
+</section>
+
+<script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+    const totalSlides = slides.length;
+
+    function showSlide(index) {
+        slides.forEach((slide, i) => {
+            slide.style.opacity = i === index ? '1' : '0';
+            slide.style.zIndex = i === index ? '2' : '1';
+        });
+        
+        dots.forEach((dot, i) => {
+            dot.style.opacity = i === index ? '1' : '0.5';
+        });
+    }
+
+    function nextSlide() {
+        currentSlide = (currentSlide + 1) % totalSlides;
+        showSlide(currentSlide);
+    }
+
+    function goToSlide(index) {
+        currentSlide = index;
+        showSlide(currentSlide);
+    }
+
+    // Auto-advance slides every 5 seconds
+    setInterval(nextSlide, 5000);
+
+    // Initialize first slide
+    showSlide(0);
+</script>
+
+<!--Hero Section end-->
+
+    
+    
+<!--About us Begins-->
+    <!-- CSS Styles - Add to your existing stylesheet or in <style> tags -->
+<style>
+    :root {
+        --primary-color: #001f3f;
+        --accent-color: #0074D9;
+        --gold-color: #FFD700;
+    }
+
+    .about-section {
+        background-color: #CCC;
+        background-image: url('./img/background.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        padding: 80px 0;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .about-section::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.4);
+        z-index: 1;
+    }
+
+    .about-section .container {
+        position: relative;
+        z-index: 2;
+    }
+
+    .about-card {
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        padding: 50px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .about-image-wrapper {
+        position: relative;
+        overflow: hidden;
+        border-radius: 15px;
+        box-shadow: 0 15px 40px rgba(0, 31, 63, 0.3);
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+        opacity: 0;
+        transform: translateX(-100px);
+        transition: all 1s ease-out;
+    }
+
+    .about-image-wrapper.animate {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    .about-image-wrapper:hover {
+        transform: translateX(0) scale(1.05);
+    }
+
+    .about-image {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.4s ease;
+    }
+
+    .about-image-wrapper:hover .about-image {
+        transform: scale(1.1);
+    }
+
+    .about-content {
+        opacity: 0;
+        transform: translateX(100px);
+        transition: all 1s ease-out;
+    }
+
+    .about-content.animate {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    .section-title {
+        font-weight: 800;
+        font-size: 3rem;
+        color: var(--primary-color);
+        margin-bottom: 30px;
+        position: relative;
+        display: inline-block;
+    }
+
+    .section-title::after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 80px;
+        height: 4px;
+        background: linear-gradient(90deg, var(--accent-color), var(--gold-color));
+        border-radius: 2px;
+    }
+
+    .about-description {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        color: #333;
+        margin-bottom: 25px;
+    }
+
+    .investment-list {
+        list-style: none;
+        padding: 0;
+        margin: 30px 0;
+    }
+
+    .investment-item {
+        padding: 20px;
+        margin-bottom: 15px;
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        border-left: 4px solid var(--accent-color);
+        border-radius: 10px;
+        transition: all 0.3s ease;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .investment-item:hover {
+        transform: translateX(10px);
+        box-shadow: 0 5px 20px rgba(0, 116, 217, 0.2);
+        border-left-color: var(--gold-color);
+    }
+
+    .investment-item strong {
+        color: var(--primary-color);
+        font-size: 1.15rem;
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    .cta-button {
+        display: inline-block;
+        background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+        color: white;
+        text-decoration: none;
+        padding: 15px 40px;
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 30px rgba(0, 116, 217, 0.3);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .cta-button::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+        transition: left 0.5s ease;
+    }
+
+    .cta-button:hover::before {
+        left: 100%;
+    }
+
+    .cta-button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 40px rgba(0, 116, 217, 0.4);
+        color: white;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 991px) {
+        .about-card {
+            padding: 40px 30px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+        }
+
+        .about-image-wrapper {
+            margin-bottom: 40px;
+            max-width: 100%;
+        }
+
+        .about-image-wrapper {
+            transform: translateY(-50px);
+        }
+
+        .about-image-wrapper.animate {
+            transform: translateY(0);
+        }
+
+        .about-content {
+            transform: translateY(50px);
+        }
+
+        .about-content.animate {
+            transform: translateY(0);
+        }
+    }
+
+    @media (max-width: 767px) {
+        .about-section {
+            padding: 60px 0;
+        }
+
+        .about-card {
+            padding: 30px 20px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+        }
+
+        .about-description {
+            font-size: 1rem;
+        }
+
+        .investment-item {
+            padding: 15px;
+        }
+
+        .cta-button {
+            padding: 12px 30px;
+            font-size: 1rem;
+            width: 100%;
+            text-align: center;
+        }
+    }
+
+    @media (min-width: 1200px) {
+        .about-image-wrapper {
+            max-width: 550px;
+        }
+    }
+</style>
+
+<!-- HTML Section - Add to your page body -->
+<section class="about-section py-5">
+    <div class="container">
+        <div class="about-card">
+            <div class="row align-items-center g-4">
+                
+                <!-- Image Section - Slides from LEFT on desktop -->
+                <div class="col-lg-5 col-md-12">
+                    <div class="about-image-wrapper" id="aboutImage">
+                        <img src="./img/mining img.jpeg" alt="About Zexpaids Investment" class="about-image">
+                    </div>
+                </div>
+                
+                <!-- Content Section - Slides from RIGHT on desktop -->
+                <div class="col-lg-7 col-md-12">
+                    <div class="about-content" id="aboutContent">
+                        <h2 class="section-title">About Us</h2>
+                        
+                        <p class="about-description">
+                            <strong>Zexpaids.com</strong> offers expert guidance and high-quality investment opportunities across multiple sectors, 
+                            including cryptocurrency, forex trading, gold mining, and real estate. Our platform enables clients to 
+                            diversify their investment portfolios by providing access to a range of lucrative markets.
+                        </p>
+                        
+                        <ul class="investment-list">
+                            <li class="investment-item">
+                                <strong>Cryptocurrency Investments</strong>
+                                Participate in the dynamic digital currency market with simplified processes and expert insights.
+                            </li>
+                            <li class="investment-item">
+                                <strong>Forex Trading</strong>
+                                Gain advanced tools and professional insights to navigate the forex market effectively.
+                            </li>
+                            <li class="investment-item">
+                                <strong>Gold Mining</strong>
+                                Invest in sustainable gold mining operations for long-term portfolio diversification.
+                            </li>
+                            <li class="investment-item">
+                                <strong>Real Estate</strong>
+                                Focus on emerging markets and high-growth areas for significant returns on investment.
+                            </li>
+                        </ul>
+                        
+                        <p class="about-description">
+                            At <strong>Zexpaids.com</strong>, we are committed to delivering secure, transparent, and efficient 
+                            investment solutions tailored to meet the diverse needs of our clients worldwide.
+                        </p>
+                        
+                        <div class="mt-4">
+                            <a href="#" class="cta-button">Learn More </a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- JavaScript - Add before closing </body> tag or in your script file -->
+<script>
+    // Trigger animations when section comes into view
+    const observerOptions = {
+        threshold: 0.2,
+        rootMargin: '0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                document.getElementById('aboutImage').classList.add('animate');
+                document.getElementById('aboutContent').classList.add('animate');
+                observer.disconnect();
+            }
+        });
+    }, observerOptions);
+
+    const aboutSection = document.querySelector('.about-section');
+    if (aboutSection) {
+        observer.observe(aboutSection);
+    }
+</script>
+<!--About us Ends-->
+
+ <div class="whatsapp-button">
+    <a href="https://wa.me/18483602772?text=I%20am%20interested%20in%20your%20Company%20package" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+    <div class="whatsapp-message">Click Me</div>
+    <style>
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            width: 80px; /* Increased size */
+            height: 80px; /* Increased size */
+            background-color: #25D366;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.5); /* Slightly stronger shadow */
+            z-index: 1000;
+            opacity: 0;
+            animation: fadeInOut 5s infinite;
+        }
+
+        .whatsapp-button img {
+            width: 40px; /* Increased icon size */
+            height: 40px; /* Increased icon size */
+        }
+
+        .whatsapp-message {
+            position: absolute;
+            bottom: 90px; /* Adjusted position for larger button */
+            left: 10px;
+            color: white;
+            font-size: 18px; /* Increased font size */
+            font-weight: bold; /* Emphasized text */
+            transform: rotate(-20deg);
+            white-space: nowrap;
+            text-shadow: 1px 1px 3px black;
+        }
+
+        @keyframes fadeInOut {
+            0%, 100% { opacity: 0; }
+            10%, 90% { opacity: 1; }
+        }
+
+        @media (max-width: 768px) {
+            .whatsapp-button {
+                width: 70px; /* Slightly smaller size for smaller screens */
+                height: 70px;
+            }
+
+            .whatsapp-button img {
+                width: 35px; /* Scaled icon size */
+                height: 35px;
+            }
+
+            .whatsapp-message {
+                font-size: 16px; /* Scaled font size */
+            }
+        }
+    </style>
+</div>
+        
+        <section class="py-10 md:py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <!-- Video Container -->
+            <div class="mb-12 bg-black p-4 md:p-6 rounded-lg">
+                <div class="relative w-full" style="padding-bottom: 56.25%;">
+                    <iframe 
+                        class="absolute top-0 left-0 w-full h-full rounded-lg shadow-2xl"
+                        src="https://www.youtube.com/embed/XVLZx8uhjlo" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+    
+            <!-- Content Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+                <!-- Image Column -->
+                <div class="relative">
+                    <div class="relative overflow-hidden rounded-lg shadow-2xl">
+                        <img 
+                            src="./img/gold.jpg" 
+                            class="w-full h-[300px] md:h-[400px] lg:h-[500px] object-cover" 
+                            alt="Gold Investment">
+                        <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-darker/95 to-transparent"></div>
+                    </div>
+                </div>
+    
+                <!-- Text Column -->
+                <div class="bg-darker rounded-lg p-6 md:p-10 lg:p-12">
+                    <h2 class="font-hero text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-5" data-scroll="in">
+                        Comprehensive and <span class="text-primary-lighter">Tailored</span><br class="hidden md:block"> Gold Investment Solutions
+                    </h2>
+                    
+                    <h4 class="text-base md:text-lg mb-8 text-white leading-relaxed" data-scroll="in">
+                        Your financial goals are diverse and intricate. That's why we provide a broad spectrum of 
+                        guidance, strategies, and products for your gold investment needs.
+                    </h4>
+                    
+                    <a 
+                        href="https://zexpaid.online/apps/register" 
+                        class="button w-fit relative inline-block bg-primary-lighter text-black font-semibold px-8 py-3 rounded-lg hover:bg-yellow-500 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1" 
+                        data-scroll="in">
+                        <span class="btn-line">
+                            Get Focused
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+            <section class="mt-20">
+                <div class="mx-auto max-w-screen-xl p-5 lg:px-24">
+                    
+                    <div class="flex flex-col lg:flex-row space-y-4 lg:space-y-0 lg:space-x-6 justify-center mt-2 relative z-10">
+
+                        <div class="lg:w-1/3 p-5 lg:p-10 border- border-primary bg-darkest rounded-md shadow-lg">
+                            <div class=" flex flex-col space-y-6">
+                                <div class="icon-holder text-primary p-2 bg-primary-transparent h-20 w-20 rounded-full flex justify-center items-center">
+                                    <svg role="img" width="25" height="25" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <title>Apache Kafka</title>
+                                        <path fill="#284ef8" d="M9.71 2.136a1.43 1.43 0 0 0-2.047 0h-.007a1.48 1.48 0 0 0-.421 1.042c0 .41.161.777.422 1.039l.007.007c.257.264.616.426 1.019.426.404 0 .766-.162 1.027-.426l.003-.007c.261-.262.421-.629.421-1.039 0-.408-.159-.777-.421-1.042H9.71zM8.683 22.295c.404 0 .766-.167 1.027-.429l.003-.008c.261-.261.421-.631.421-1.036 0-.41-.159-.778-.421-1.044H9.71a1.42 1.42 0 0 0-1.027-.432 1.4 1.4 0 0 0-1.02.432h-.007c-.26.266-.422.634-.422 1.044 0 .406.161.775.422 1.036l.007.008c.258.262.617.429 1.02.429zm7.89-4.462c.359-.096.683-.33.882-.684l.027-.052a1.47 1.47 0 0 0 .114-1.067 1.454 1.454 0 0 0-.675-.896l-.021-.014a1.425 1.425 0 0 0-1.078-.132c-.36.091-.684.335-.881.686-.2.349-.241.75-.146 1.119.099.363.33.691.675.896h.002c.346.203.737.239 1.101.144zm-6.405-7.342a2.083 2.083 0 0 0-1.485-.627c-.58 0-1.103.242-1.482.627-.378.385-.612.916-.612 1.507s.233 1.124.612 1.514a2.08 2.08 0 0 0 2.967 0c.379-.39.612-.923.612-1.514s-.233-1.122-.612-1.507zm-.835-2.51c.843.141 1.6.552 2.178 1.144h.004c.092.093.182.196.265.299l1.446-.851a3.176 3.176 0 0 1-.047-1.808 3.149 3.149 0 0 1 1.456-1.926l.025-.016a3.062 3.062 0 0 1 2.345-.306c.77.21 1.465.721 1.898 1.482v.002c.431.757.518 1.626.313 2.408a3.145 3.145 0 0 1-1.456 1.928l-.198.118h-.02a3.095 3.095 0 0 1-2.154.201 3.127 3.127 0 0 1-1.514-.944l-1.444.848a4.162 4.162 0 0 1 0 2.879l1.444.846c.413-.47.939-.789 1.514-.944a3.041 3.041 0 0 1 2.371.319l.048.023v.002a3.17 3.17 0 0 1 1.408 1.906 3.215 3.215 0 0 1-.313 2.405l-.026.053-.003-.005a3.147 3.147 0 0 1-1.867 1.436 3.096 3.096 0 0 1-2.371-.318v-.006a3.156 3.156 0 0 1-1.456-1.927 3.175 3.175 0 0 1 .047-1.805l-1.446-.848a3.905 3.905 0 0 1-.265.294l-.004.005a3.938 3.938 0 0 1-2.178 1.138v1.699a3.09 3.09 0 0 1 1.56.862l.002.004c.565.572.914 1.368.914 2.243 0 .873-.35 1.664-.914 2.239l-.002.009a3.1 3.1 0 0 1-2.21.931 3.1 3.1 0 0 1-2.206-.93h-.002v-.009a3.186 3.186 0 0 1-.916-2.239c0-.875.35-1.672.916-2.243v-.004h.002a3.1 3.1 0 0 1 1.558-.862v-1.699a3.926 3.926 0 0 1-2.176-1.138l-.006-.005a4.098 4.098 0 0 1-1.173-2.874c0-1.122.452-2.136 1.173-2.872h.006a3.947 3.947 0 0 1 2.176-1.144V6.289a3.137 3.137 0 0 1-1.558-.864h-.002v-.004a3.192 3.192 0 0 1-.916-2.243c0-.871.35-1.669.916-2.243l.002-.002A3.084 3.084 0 0 1 8.683 0c.861 0 1.641.355 2.21.932v.002h.002c.565.574.914 1.372.914 2.243 0 .876-.35 1.667-.914 2.243l-.002.005a3.142 3.142 0 0 1-1.56.864v1.692zm8.121-1.129l-.012-.019a1.452 1.452 0 0 0-.87-.668 1.43 1.43 0 0 0-1.103.146h.002c-.347.2-.58.529-.677.896-.095.365-.054.768.146 1.119l.007.009c.2.347.519.579.874.673.357.103.755.059 1.098-.144l.019-.009a1.47 1.47 0 0 0 .657-.885 1.493 1.493 0 0 0-.141-1.118"></path>
+                                    </svg>
+                                </div>
+                                <!-- Updated -->
+                                <h2 class="text-2xl font-bold mb-8 font-hero text-light-inverse">Crypto Investment Services</h2>
+                                <p class="text-lg mb-10 text-light-inverse" data-scroll="in">Our crypto investment strategy focuses on long-term 
+                                    growth and value, aiming to minimize volatility and transactional activity.</p>
+                            </div>
+                        </div>
+
+                        <div class="lg:w-1/3 p-5 lg:p-10 border-2 border-primary bg-primary-transparent rounded-md shadow-lg">
+                            <div class=" flex flex-col space-y-6">
+                                <div class="icon-holder text-primary p-2 bg-primary-transparent h-20 w-20 rounded-full flex justify-center items-center">
+                                    <svg role="img" width="25" height="25" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <title>Buffer</title>
+                                        <path fill="#284ef8" d="M1.371 5.476L11.943 0l10.686 5.476-10.686 5.495zm3.36 4.81l7.212 3.547 7.288-3.547 3.398 1.655-10.686 5.202L1.371 11.94zm0 6.171l7.212 3.911 7.288-3.91 3.398 1.815L11.943 24 1.371 18.273z"></path>
+                                    </svg>
+                                </div>
+                                <!-- Updated -->
+                                <h2 class="text-2xl font-bold mb-8 font-hero">Top Forex Trading Strategy</h2>
+                                <p class="text-lg mb-10" data-scroll="in">Discover a globally recognized and personalized approach to forex trading, 
+                                    designed to meet your needs and help you maximize your trading success.</p>
+                                </div>
+                        </div>
+
+                        <div class="lg:w-1/3 p-5 lg:p-10 border- border-primary bg-darkest rounded-md shadow-lg">
+                            <div class=" flex flex-col space-y-6">
+                                <div class="icon-holder text-primary p-2 bg-primary-transparent h-20 w-20 rounded-full flex justify-center items-center">
+                                    <svg role="img" width="25" height="25" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <title>Coderwall</title>
+                                        <path fill="#284ef8" d="M21.354 18.708c1.46 0 2.646 1.185 2.646 2.646C24 22.814 22.814 24 21.354 24s-2.646-1.186-2.646-2.646c0-1.458 1.185-2.646 2.646-2.646zM12 9.354c1.46 0 2.646 1.186 2.646 2.646S13.46 14.646 12 14.646 9.354 13.46 9.354 12 10.54 9.354 12 9.354zm9.354 0C22.814 9.354 24 10.54 24 12s-1.186 2.646-2.646 2.646S18.708 13.46 18.708 12s1.185-2.646 2.646-2.646zM12 0c1.46 0 2.646 1.185 2.646 2.646 0 1.46-1.186 2.646-2.646 2.646S9.354 4.106 9.354 2.646 10.54 0 12 0zM2.646 0c1.46 0 2.646 1.185 2.646 2.646 0 1.46-1.186 2.646-2.646 2.646S0 4.106 0 2.646 1.186 0 2.646 0zm18.708 0C22.814 0 24 1.185 24 2.646c0 1.46-1.186 2.646-2.646 2.646s-2.646-1.186-2.646-2.646S19.893 0 21.354 0z"></path>
+                                    </svg>
+                                </div>
+                                <!-- Updated -->
+                                <h2 class="text-2xl font-bold mb-8 font-hero text-light-inverse">Real Estate Management Consulting Services</h2>
+                                <p class="text-lg mb-10 text-light-inverse" data-scroll="in">Our real estate management consulting services focus on addressing our clients' most critical issues and opportunities: property strategy, operational efficiency, technological integration, advanced data analytics, financial planning, and sustainability practices across all real estate sectors.
+                                </p>
+
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </section>
+
+            
+<style>
+        .benchmark-section {
+            --primary-light: #60a5fa;
+            --darker: #0f172a;
+        }
+
+        .benchmark-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .benchmark-bg::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(96, 165, 250, 0.1) 0%, transparent 70%);
+            animation: benchmark-pulse 8s ease-in-out infinite;
+        }
+
+        .benchmark-bg::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                linear-gradient(90deg, transparent 0%, rgba(96, 165, 250, 0.05) 50%, transparent 100%),
+                repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(96, 165, 250, 0.03) 2px, rgba(96, 165, 250, 0.03) 4px);
+            opacity: 0.3;
+        }
+
+        @keyframes benchmark-pulse {
+            0%, 100% {
+                transform: translate(0, 0) scale(1);
+                opacity: 0.3;
+            }
+            50% {
+                transform: translate(-10%, -10%) scale(1.1);
+                opacity: 0.5;
+            }
+        }
+
+        @keyframes benchmark-slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes benchmark-slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes benchmark-fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .benchmark-animate {
+            opacity: 0;
+        }
+
+        .benchmark-animate.benchmark-animated {
+            animation-fill-mode: forwards;
+        }
+
+        .benchmark-slide-left.benchmark-animated {
+            animation: benchmark-slideInLeft 0.8s ease-out forwards;
+        }
+
+        .benchmark-slide-up.benchmark-animated {
+            animation: benchmark-slideInUp 0.8s ease-out forwards;
+        }
+
+        .benchmark-fade.benchmark-animated {
+            animation: benchmark-fadeIn 0.8s ease-out forwards;
+        }
+
+        .benchmark-highlight {
+            color: var(--primary-light);
+            position: relative;
+            display: inline-block;
+        }
+
+        .benchmark-highlight::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-light);
+            transition: width 0.6s ease-out;
+        }
+
+        .benchmark-highlight.benchmark-animated::after {
+            width: 100%;
+        }
+
+        .benchmark-button {
+            background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+            color: white;
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(96, 165, 250, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .benchmark-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .benchmark-button:hover::before {
+            left: 100%;
+        }
+
+        .benchmark-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(96, 165, 250, 0.4);
+        }
+
+        .benchmark-content {
+            position: relative;
+            z-index: 10;
+        }
+
+        .benchmark-shape {
+            position: absolute;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(96, 165, 250, 0.15), transparent);
+            animation: benchmark-float 6s ease-in-out infinite;
+        }
+
+        .benchmark-shape-1 {
+            width: 150px;
+            height: 150px;
+            top: 10%;
+            right: 10%;
+            animation-delay: 0s;
+        }
+
+        .benchmark-shape-2 {
+            width: 100px;
+            height: 100px;
+            bottom: 20%;
+            left: 5%;
+            animation-delay: 2s;
+        }
+
+        @keyframes benchmark-float {
+            0%, 100% {
+                transform: translateY(0) translateX(0);
+            }
+            50% {
+                transform: translateY(-20px) translateX(10px);
+            }
+        }
+    </style>
+
+    <section class="benchmark-section my-20">
+        <div class="grid grid-cols-1 lg:grid-cols-2 md:flex-row items-center md:space-x-16 justify-center lg:p-20">
+            <div class="flex flex-col benchmark-bg h-full rounded-xl overflow-hidden">
+                <div class="benchmark-shape benchmark-shape-1"></div>
+                <div class="benchmark-shape benchmark-shape-2"></div>
+                
+                <div class="p-8 md:p-10 benchmark-content">
+                    <h2 class="text-4xl font-bold mb-8 font-hero benchmark-animate benchmark-slide-left" style="animation-delay: 0.1s; color: rgb(209, 213, 219);">
+                        The most important benchmark of all is your clients vision.
+                    </h2>
+                    
+                    <p class="text-lg mb-10 text-gray-300 benchmark-animate benchmark-slide-up" style="animation-delay: 0.4s">
+                        Zexpaid Financial Services has spent 15 years partnering with advisors to engineer custom direct indexing solutions. Click to learn the benefits of our transparent, rules-based approach to passive portfolio construction.
+                    </p>
+                    
+                    <a href="#contact" class="benchmark-button benchmark-animate benchmark-fade" style="animation-delay: 0.6s">
+                        Talk With Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const benchmarkObserverOptions = {
+            threshold: 0.2,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const benchmarkObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('benchmark-animated');
+                }
+            });
+        }, benchmarkObserverOptions);
+
+        document.querySelectorAll('.benchmark-animate').forEach(el => {
+            benchmarkObserver.observe(el);
+        });
+    </script>
+
+            <section class="mt-20">
+                <div class="mx-auto max-w-7xl p-8 lg:p-32">
+                    <h2 class="text-4xl font-bold font-hero text-center">
+                        Our Investors have trusted us with more than <span class="text-primary-light">$198 million</span> since inception
+                    </h2>
+
+                    <div class="flex flex-col lg:flex-row space-y-4 lg:space-y-0 lg:space-x-4 justify-center mt-10 relative z-10">
+
+                        <div class="lg:w-1/3 p-5 lg:p-10 border- border-primary bg-darkest rounded-md shadow-lg">
+                            <div class=" flex flex-col space-y-6">
+                                <div class="icon-holder text-primary p-2 bg-primary-100 h-20 w-20 rounded-full flex justify-center items-center">
+                                    
+                                    <svg role="img" width="25" height="25" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <title>Buffer</title>
+                                        <path fill="#284ef8" d="M1.371 5.476L11.943 0l10.686 5.476-10.686 5.495zm3.36 4.81l7.212 3.547 7.288-3.547 3.398 1.655-10.686 5.202L1.371 11.94zm0 6.171l7.212 3.911 7.288-3.91 3.398 1.815L11.943 24 1.371 18.273z"></path>
+                                    </svg>
+                                </div>
+                                <!-- Updated -->
+                                <h2 class="text-2xl font-bold mb-8 font-hero text-light-inverse">Exclusive Opportunities</h2>
+                                <p class="text-lg mb-10 text-light-inverse" data-scroll="in">Gain access to investments usually available only to institutions.</p>
+
+                            </div>
+                        </div>
+
+                        <div class="lg:w-1/3 p-5 lg:p-10 border-2 border-primary bg-primary-transparent rounded-md shadow-lg">
+                            <div class=" flex flex-col space-y-6">
+                                <div class="icon-holder text-primary p-2 bg-primary-100 h-20 w-20 rounded-full flex justify-center items-center">
+                                    
+                                <svg role="img" width="25" height="25" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <title>Apache Kafka</title>
+                                        <path fill="#284ef8" d="M9.71 2.136a1.43 1.43 0 0 0-2.047 0h-.007a1.48 1.48 0 0 0-.421 1.042c0 .41.161.777.422 1.039l.007.007c.257.264.616.426 1.019.426.404 0 .766-.162 1.027-.426l.003-.007c.261-.262.421-.629.421-1.039 0-.408-.159-.777-.421-1.042H9.71zM8.683 22.295c.404 0 .766-.167 1.027-.429l.003-.008c.261-.261.421-.631.421-1.036 0-.41-.159-.778-.421-1.044H9.71a1.42 1.42 0 0 0-1.027-.432 1.4 1.4 0 0 0-1.02.432h-.007c-.26.266-.422.634-.422 1.044 0 .406.161.775.422 1.036l.007.008c.258.262.617.429 1.02.429zm7.89-4.462c.359-.096.683-.33.882-.684l.027-.052a1.47 1.47 0 0 0 .114-1.067 1.454 1.454 0 0 0-.675-.896l-.021-.014a1.425 1.425 0 0 0-1.078-.132c-.36.091-.684.335-.881.686-.2.349-.241.75-.146 1.119.099.363.33.691.675.896h.002c.346.203.737.239 1.101.144zm-6.405-7.342a2.083 2.083 0 0 0-1.485-.627c-.58 0-1.103.242-1.482.627-.378.385-.612.916-.612 1.507s.233 1.124.612 1.514a2.08 2.08 0 0 0 2.967 0c.379-.39.612-.923.612-1.514s-.233-1.122-.612-1.507zm-.835-2.51c.843.141 1.6.552 2.178 1.144h.004c.092.093.182.196.265.299l1.446-.851a3.176 3.176 0 0 1-.047-1.808 3.149 3.149 0 0 1 1.456-1.926l.025-.016a3.062 3.062 0 0 1 2.345-.306c.77.21 1.465.721 1.898 1.482v.002c.431.757.518 1.626.313 2.408a3.145 3.145 0 0 1-1.456 1.928l-.198.118h-.02a3.095 3.095 0 0 1-2.154.201 3.127 3.127 0 0 1-1.514-.944l-1.444.848a4.162 4.162 0 0 1 0 2.879l1.444.846c.413-.47.939-.789 1.514-.944a3.041 3.041 0 0 1 2.371.319l.048.023v.002a3.17 3.17 0 0 1 1.408 1.906 3.215 3.215 0 0 1-.313 2.405l-.026.053-.003-.005a3.147 3.147 0 0 1-1.867 1.436 3.096 3.096 0 0 1-2.371-.318v-.006a3.156 3.156 0 0 1-1.456-1.927 3.175 3.175 0 0 1 .047-1.805l-1.446-.848a3.905 3.905 0 0 1-.265.294l-.004.005a3.938 3.938 0 0 1-2.178 1.138v1.699a3.09 3.09 0 0 1 1.56.862l.002.004c.565.572.914 1.368.914 2.243 0 .873-.35 1.664-.914 2.239l-.002.009a3.1 3.1 0 0 1-2.21.931 3.1 3.1 0 0 1-2.206-.93h-.002v-.009a3.186 3.186 0 0 1-.916-2.239c0-.875.35-1.672.916-2.243v-.004h.002a3.1 3.1 0 0 1 1.558-.862v-1.699a3.926 3.926 0 0 1-2.176-1.138l-.006-.005a4.098 4.098 0 0 1-1.173-2.874c0-1.122.452-2.136 1.173-2.872h.006a3.947 3.947 0 0 1 2.176-1.144V6.289a3.137 3.137 0 0 1-1.558-.864h-.002v-.004a3.192 3.192 0 0 1-.916-2.243c0-.871.35-1.669.916-2.243l.002-.002A3.084 3.084 0 0 1 8.683 0c.861 0 1.641.355 2.21.932v.002h.002c.565.574.914 1.372.914 2.243 0 .876-.35 1.667-.914 2.243l-.002.005a3.142 3.142 0 0 1-1.56.864v1.692zm8.121-1.129l-.012-.019a1.452 1.452 0 0 0-.87-.668 1.43 1.43 0 0 0-1.103.146h.002c-.347.2-.58.529-.677.896-.095.365-.054.768.146 1.119l.007.009c.2.347.519.579.874.673.357.103.755.059 1.098-.144l.019-.009a1.47 1.47 0 0 0 .657-.885 1.493 1.493 0 0 0-.141-1.118"></path>
+                                    </svg>
+                                </div>
+
+                                <h2 class=" text-2xl font-bold mb-8 font-hero">Secured Transactions</h2>
+                                <p class="text-lg mb-10" data-scroll="in">Protect your prinicipal with investments based
+                                    on
+                                    high quality assets.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="lg:w-1/3 p-5 lg:p-10 border- border-primary bg-darkest rounded-md shadow-lg">
+                            <div class=" flex flex-col space-y-6">
+                                <div class="icon-holder text-primary p-2 bg-primary-100 h-20 w-20 rounded-full flex justify-center items-center">
+                                    
+                                    <svg role="img" width="25" height="25" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <title>Coderwall</title>
+                                        <path fill="#284ef8" d="M21.354 18.708c1.46 0 2.646 1.185 2.646 2.646C24 22.814 22.814 24 21.354 24s-2.646-1.186-2.646-2.646c0-1.458 1.185-2.646 2.646-2.646zM12 9.354c1.46 0 2.646 1.186 2.646 2.646S13.46 14.646 12 14.646 9.354 13.46 9.354 12 10.54 9.354 12 9.354zm9.354 0C22.814 9.354 24 10.54 24 12s-1.186 2.646-2.646 2.646S18.708 13.46 18.708 12s1.185-2.646 2.646-2.646zM12 0c1.46 0 2.646 1.185 2.646 2.646 0 1.46-1.186 2.646-2.646 2.646S9.354 4.106 9.354 2.646 10.54 0 12 0zM2.646 0c1.46 0 2.646 1.185 2.646 2.646 0 1.46-1.186 2.646-2.646 2.646S0 4.106 0 2.646 1.186 0 2.646 0zm18.708 0C22.814 0 24 1.185 24 2.646c0 1.46-1.186 2.646-2.646 2.646s-2.646-1.186-2.646-2.646S19.893 0 21.354 0z"></path>
+                                    </svg>
+                                </div>
+
+                                <h2 class=" text-2xl font-bold mb-8 font-hero text-light-inverse">Stable Returns</h2>
+                                <p class="text-lg mb-10 text-light-inverse" data-scroll="in">Generate passive income and hedge against market
+                                    volatility.
+                                </p>
+                            </div>
+                        </div>
+                        <div class=" bg-dot absolute h-full w-full -top-20 -left-24 -z-1">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mt-20">
+                <div class="mx-auto mx-7xl">
+                    <div class="flex flex-col lg:flex-row justify-center">
+                        <!-- Updated -->
+                        <div class=" lg:block lg:w-1/2 relative bg-primary">
+                            <div class="relative z-10 ">
+                                <img src="./img/oil.mine.jpg" class=" object-cover w-full h-full" data-scroll="in">
+                            </div>
+                            <div class="w-full h-full absolute bottom-5 left-0 bg-primary opacity-20  z-0">
+                            </div>
+                        </div>
+
+                        <div class="lg:w-1/2 bg-darkest-inverse text-gray-100">
+                            <div class="mx-auto flex flex-col p-6 lg:p-28 justify-center items-center text-center lg:justify-between">
+                                <h2 class="text-4xl font-bold mb-10 font-hero" data-scroll="in">The Most Reliable <span class="text-primary-light">Investment Strategy</span></h2>
+                                <h5 class="text-lg text-light-inverse" data-scroll="in">
+                                    After understanding your financial goals and the impact you want your investments to have, we strategically invest in the oil mining sector. Our globally diversified, cost-efficient strategies are designed to maximize returns and drive you towards your financial objectives.
+                                </h5>
+                            </div>
+                        </div>
+
+                        
+                    </div>
+                </div>
+            </section>
+
+            <style>
+.house-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 20px;
+}
+
+.house-tab{
+    min-width: 350px;
+    width: 350px;
+    max-width: 350px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 3px 1px 7px rgba(0,0,0,0.2)
+}
+
+.house-top{
+    height: 15rem;
+    overflow: hidden;
+    background: black;
+    position: relative;
+}
+.house-top img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.house-price{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--dark);
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--darkest-inverse);
+}
+
+.house-bottom{
+    padding: 10px;
+    background: var(--dark);
+}
+
+.house-location{
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--primary-light);
+}
+
+.house-name{
+    margin-top: 3px;
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--darkest-inverse);
+}
+
+.house-btn-tab{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    padding: 20px;
+}
+
+.house-btn{
+    width: fit-content;
+}
+
+
+@media screen and (max-width: 480px){
+    .house-tab{
+        min-width: 100%;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .house-btn{
+        width: 100%;
+    }
+}
+</style>
+
+
+<section class="mt-10">
+    <div class="package-div">
+        <h2 class="text-4xl font-bold font-hero text-center">
+            Invest in <span class="text-primary-light">Real Estate</span> Now
+        </h2>
+        <!---class="flex justify-center flex-row space-y-4 lg:space-y-0 lg:space-x-4 mt-10 relative z-10"-->
+        
+        <!--New id: for Navigation: house-list-->
+        
+        <div class="house-list" id="house-list">
+                            <a href="https://wa.me/+18483602772?text=Hello%2C+%2AReal-Estate+Investment+Request%2A" class="house-tab">
+                    <div class="house-top">
+                        <div class="house-price">$ 340,000</div>
+                        <img src="../img/bd1.jpeg" alt="">
+                    </div>
+                    <div class="house-bottom">
+                        <div class="house-location">Carlifonia, USA</div>
+                        <div class="house-name">5 Bedroom Detached Duplex Plot</div>
+                    </div>
+                </a>
+                            <a href="https://wa.me/+18483602772?text=Hello%2C+%2AReal-Estate+Investment+Request%2A" class="house-tab">
+                    <div class="house-top">
+                        <div class="house-price">$ 255,000</div>
+                        <img src="../img/bd2.jpeg" alt="">
+                    </div>
+                    <div class="house-bottom">
+                        <div class="house-location">Netherland, Europe</div>
+                        <div class="house-name">Duurstede Abandoned Castle</div>
+                    </div>
+                </a>
+                            <a href="https://wa.me/+18483602772?text=Hello%2C+%2AReal-Estate+Investment+Request%2A" class="house-tab">
+                    <div class="house-top">
+                        <div class="house-price">$ 279,000</div>
+                        <img src="../img/bd3.jpeg" alt="">
+                    </div>
+                    <div class="house-bottom">
+                        <div class="house-location">Texas, USA</div>
+                        <div class="house-name">3 Bedroom Duplex @ RocketHomes</div>
+                    </div>
+                </a>
+                            <a href="https://wa.me/+18483602772?text=Hello%2C+%2AReal-Estate+Investment+Request%2A" class="house-tab">
+                    <div class="house-top">
+                        <div class="house-price">$ 398,900</div>
+                        <img src="../img/bd4.jpeg" alt="">
+                    </div>
+                    <div class="house-bottom">
+                        <div class="house-location">Florida, USA</div>
+                        <div class="house-name">4 Bath, 4 Bedroom duplex</div>
+                    </div>
+                </a>
+                            <a href="https://wa.me/+18483602772?text=Hello%2C+%2AReal-Estate+Investment+Request%2A" class="house-tab">
+                    <div class="house-top">
+                        <div class="house-price">$ 140,000</div>
+                        <img src="../img/bd5.jpeg" alt="">
+                    </div>
+                    <div class="house-bottom">
+                        <div class="house-location">Carlifonia, USA</div>
+                        <div class="house-name">Modern FarmHouse Duplex</div>
+                    </div>
+                </a>
+                    </div>
+
+        <div class="house-btn-tab">
+            <a target="_blank" href="https://wa.me/+18483602772?text=Hello%2C+%2AReal-Estate+Investment+Request%2A" class="house-btn button-filled">Contact Support for More Enquires</a>
+        </div>
+    </div>
+</section>
+            <section class="mt-20">
+                <div class="mx-auto mx-7xl">
+                    <div class="lg:flex flex-row justify-center relative h-scree">
+
+                        <div class=" pb-20 lg:pb-0 hidde lg:flex lg:w-1/3 lg:bg-primary text-gray-100 mx-auto justify-center items-center text-cente relative">
+
+                            <div class=" bg-darkest-inverse flex flex-col items-center justify-center p-16 lg:py-20 text-white lg:w-3/4 lg:rounded-xl text-base lg:absolute -right-16 z-20">
+                                <h3 class="text-lg mb-3 text-light-inverse">"In investing, what is comfortable is rarely profitable"
+                                </h3>
+                                <p class=" text-right text-light-inverse">--Ben Graham</p>
+                            </div>
+                        </div>
+
+                        <div class="hidde lg:block lg:w-2/3 relative bg-primary">
+                            <div class=" flex justify-center items-center h-full">
+                                <div class="flex flex-col items-center justify-center lg:p-16 lg:py-12 lg:w-2/3 rounded-xl text-base z-20">
+                                    <div class="text-left p-8 text-white flex flex-col items-start justify-center">
+                                        <!-- Updated -->
+                                        <h5 class="text-xl mb-4 font-medium">For Your Success</h5>
+                                        <h2 class="font-bold font-hero text-4xl mb-4" data-scroll="in">Revolutionizing Forex Trading</h2>
+                                        <p class="text-lg font-base mb-7 text-white" data-scroll="in">Our company is designed to empower you with the tools and insights needed for profitable forex trading. Whether you're an individual trader or a corporation, 
+                                            our specialized services can be customized to meet your unique needs. Each service is backed by our team of experts, bringing years of experience and a proven track record to help you succeed in the dynamic world of forex trading.</p>
+                                        <a href="about.html" class="button-a">Learn More</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="absolute top-0 left-0 h-full w-full">
+                                <img src="./img/forex.jpg" class=" relative z-10 h-full object-cover w-full">
+                            </div>
+                            <div class="w-full h-full absolute bottom-5 left-0 bg-primary opacity-20  z-0">
+                            </div>
+                            <div class="w-full h-full absolute left-0 top-0 bg-dark opacity-60 z-10">
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            
+
+            <!-- <section class="mt-20 h-[80vh] relative">
+                <img src="index_files/pic4.jpg" class="lg:block absolute z-1 h-full w-full object-cover">
+                <div class="w-full h-full lg:absolute left-0 top-0 bg-black opacity-60 z-2 flex flex-row justify-center items-center p-6 lg:p-20">
+
+                    <div class="text-light-inverse lg:w-1/2 relative z-10">
+                        <h2 class="font-hero font-bold text-4xl mb-10">Do you need a <span class="text-primary">financial loan</span> instantly?</h2>
+                        <p class="text-lg mb-5" data-scroll="in">If you aren't a current U.S. Bank customer, a personal loan could give you quick access to funds for your one-time financing needs up to $25,000. We consider your credit score, debt-to-income, credit history and other factors when making approval decisions.</p>
+                        <p class="text-xl" data-scroll="in">The final loan amount, annual percentage rate and estimated monthly payment may vary based on your credit score and other credit qualifiers. If you're a U.S. Bank customer, you may borrow at least $1,000 up to $50,000.</p>
+                        <br>
+                        <a href="instant-loan.html" class="button-a">Learn More</a>
+                    </div>
+
+                    <div class=" hidden lg:block lg:w-1/2"></div>
+
+                </div>
+            </section> -->
+
+            
+<style>
+.package-div{
+    padding: 30px 0 10px;
+}
+.packages-list{
+    width: 100vw;
+    margin-top: 30px;
+    padding: 15px;
+    display: flex; 
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 20px 10px;
+}
+.package-tab{
+    min-width: calc((100% - (2*10px))/3);
+    width: calc((100% - (2*10px))/3);
+    max-width: calc((100% - (2*10px))/3);
+    padding: 30px 20px;
+}
+ul{
+    width: 100%;
+    padding: 0 0 0 20px;
+}
+
+@media screen and (max-width: 900px){
+    .package-tab{
+        min-width: calc((100% - 10px)/2);
+        width: calc((100% - 10px)/2);
+        max-width: calc((100% - 10px)/2);
+        padding: 30px 20px;
+    }
+}
+
+@media screen and (max-width: 480px){
+    .packages-list{
+        width: 100vw;
+        margin-top: 30px;
+        padding: 15px;
+        display: flex; 
+        flex-wrap: wrap; 
+        gap: 20px;
+    }
+    .package-tab{
+        min-width: 100%;
+        width: 100%;
+        max-width: 100%;
+        padding: 30px 15px;
+    }
+}
+</style>
+
+
+<section class="mt-10">
+    <div class="package-div">
+        <h2 class="text-4xl font-bold font-hero text-center">
+            Start Your <span class="text-primary-light">Investment</span> Journey Today
+        </h2>
+        <div class="packages-list">
+            <div class="package-tab border- border-primary bg-darkest rounded-md shadow-lg">
+                <div class=" flex flex-col space-y-6">
+                    <div style="margin-left: auto;margin-right: auto;" class="icon-holder text-primary p-2 bg-primary-100 h-20 w-20 rounded-full flex justify-center items-center">
+                        
+                        <svg role="img" width="25" height="25" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <title>Coderwall</title>
+                            <path fill="#284ef8" d="M21.354 18.708c1.46 0 2.646 1.185 2.646 2.646C24 22.814 22.814 24 21.354 24s-2.646-1.186-2.646-2.646c0-1.458 1.185-2.646 2.646-2.646zM12 9.354c1.46 0 2.646 1.186 2.646 2.646S13.46 14.646 12 14.646 9.354 13.46 9.354 12 10.54 9.354 12 9.354zm9.354 0C22.814 9.354 24 10.54 24 12s-1.186 2.646-2.646 2.646S18.708 13.46 18.708 12s1.185-2.646 2.646-2.646zM12 0c1.46 0 2.646 1.185 2.646 2.646 0 1.46-1.186 2.646-2.646 2.646S9.354 4.106 9.354 2.646 10.54 0 12 0zM2.646 0c1.46 0 2.646 1.185 2.646 2.646 0 1.46-1.186 2.646-2.646 2.646S0 4.106 0 2.646 1.186 0 2.646 0zm18.708 0C22.814 0 24 1.185 24 2.646c0 1.46-1.186 2.646-2.646 2.646s-2.646-1.186-2.646-2.646S19.893 0 21.354 0z"></path>
+                        </svg>
+                    </div>
+
+                    <h2 style="text-align: center;text-transform: uppercase;" class="text-1xl font-bold mb-8 text-lg text-light-inverse">Basic Plan</h2>
+                    <p style="text-align: center;" class="text-lg text-2xl font-bold mb-10 text-light-inverse" data-scroll="in">($200 - $5000)</p>
+                    <ul style="list-style-type: circle; font-size: 14px; margin-left: auto; margin-right: auto;" class="text-lg text-light-inverse">
+                        <li>+5% Daily Profit</li>
+                        <li>Low entry cost for novice investors</li>
+                        <li>Diversified investment options</li>
+                        <li>Professional guidance and support</li>
+                        <li>Potential for moderate returns</li>
+                        <li>Risk management strategies</li>
+                        <li>Access to educational resources</li>
+                        <li>Regular portfolio updates</li>
+                        <li>No minimum lock-in period</li>
+                        <li>Liquidation options available</li>
+                        <li>Opportunity to learn and grow as an investor</li>
+                    </ul>
+                    <br>
+                    <br>
+                    <a href="https://zexpaid.online/apps/register" class="button-filled">Start Now</a>
+                </div>
+            </div>
+            <!------------------------------------------------------->
+
+            <!-------------------------EVEN-------------------------->
+            <div class="package-tab border-2 border-primary bg-darker rounded-md shadow-lg">
+                <div class=" flex flex-col space-y-6">
+                    <div style="margin-left: auto;margin-right: auto;" class="icon-holder text-primary p-2 bg-primary-100 h-20 w-20 rounded-full flex justify-center items-center">
+                        
+                        <svg role="img" width="25" height="25" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <title>Coderwall</title>
+                            <path fill="#284ef8" d="M21.354 18.708c1.46 0 2.646 1.185 2.646 2.646C24 22.814 22.814 24 21.354 24s-2.646-1.186-2.646-2.646c0-1.458 1.185-2.646 2.646-2.646zM12 9.354c1.46 0 2.646 1.186 2.646 2.646S13.46 14.646 12 14.646 9.354 13.46 9.354 12 10.54 9.354 12 9.354zm9.354 0C22.814 9.354 24 10.54 24 12s-1.186 2.646-2.646 2.646S18.708 13.46 18.708 12s1.185-2.646 2.646-2.646zM12 0c1.46 0 2.646 1.185 2.646 2.646 0 1.46-1.186 2.646-2.646 2.646S9.354 4.106 9.354 2.646 10.54 0 12 0zM2.646 0c1.46 0 2.646 1.185 2.646 2.646 0 1.46-1.186 2.646-2.646 2.646S0 4.106 0 2.646 1.186 0 2.646 0zm18.708 0C22.814 0 24 1.185 24 2.646c0 1.46-1.186 2.646-2.646 2.646s-2.646-1.186-2.646-2.646S19.893 0 21.354 0z"></path>
+                        </svg>
+                    </div>
+
+                    <h2 style="text-align: center;text-transform: uppercase;" class="text-1xl font-bold mb-8 text-lg">Advanced Plan</h2>
+                    <p style="text-align: center;" class="text-lg text-2xl font-bold mb-10" data-scroll="in">($5000 - $30,000)</p>
+                    <ul style="list-style-type: circle; font-size: 14px; margin-left: auto; margin-right: auto;" class="text-lg">
+                        <li>+7.5% Daily Profit</li>
+                        <li>More substantial investment potential</li>
+                        <li>Customized portfolio management</li>
+                        <li>Lower fees compared to Novice Plan</li>
+                        <li>Access to premium investment opportunities</li>
+                        <li>Higher potential returns</li>
+                        <li>Portfolio rebalancing</li>
+                        <li>Dedicated account manager</li>
+                        <li>Access to investment webinars and workshops</li>
+                        <li>Early withdrawal options</li>
+                        <li>Investment performance tracking</li>
+                    </ul>
+                    <br>
+                    <br>
+                    <a href="https://zexpaid.online/apps/register" class="button">Start Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+
+            <!---------------------------ODD----------------------------->
+            <div class="package-tab border- border-primary bg-darkest rounded-md shadow-lg">
+                <div class=" flex flex-col space-y-6">
+                    <div style="margin-left: auto;margin-right: auto;" class="icon-holder text-primary p-2 bg-primary-100 h-20 w-20 rounded-full flex justify-center items-center">
+                        
+                        <svg role="img" width="25" height="25" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <title>Coderwall</title>
+                            <path fill="#284ef8" d="M21.354 18.708c1.46 0 2.646 1.185 2.646 2.646C24 22.814 22.814 24 21.354 24s-2.646-1.186-2.646-2.646c0-1.458 1.185-2.646 2.646-2.646zM12 9.354c1.46 0 2.646 1.186 2.646 2.646S13.46 14.646 12 14.646 9.354 13.46 9.354 12 10.54 9.354 12 9.354zm9.354 0C22.814 9.354 24 10.54 24 12s-1.186 2.646-2.646 2.646S18.708 13.46 18.708 12s1.185-2.646 2.646-2.646zM12 0c1.46 0 2.646 1.185 2.646 2.646 0 1.46-1.186 2.646-2.646 2.646S9.354 4.106 9.354 2.646 10.54 0 12 0zM2.646 0c1.46 0 2.646 1.185 2.646 2.646 0 1.46-1.186 2.646-2.646 2.646S0 4.106 0 2.646 1.186 0 2.646 0zm18.708 0C22.814 0 24 1.185 24 2.646c0 1.46-1.186 2.646-2.646 2.646s-2.646-1.186-2.646-2.646S19.893 0 21.354 0z"></path>
+                        </svg>
+                    </div>
+
+                    <h2 style="text-align: center;text-transform: uppercase;" class="text-1xl font-bold mb-8 text-lg text-light-inverse">Professional Plan</h2>
+                    <p style="text-align: center;" class="text-lg text-2xl font-bold mb-10 text-light-inverse" data-scroll="in">($30,000 - $100,000)</p>
+                    <ul style="list-style-type: circle; font-size: 14px; margin-left: auto; margin-right: auto;" class="text-lg text-light-inverse">
+                        <li>+10% Daily Profit</li>
+                        <li>Enhanced portfolio diversification</li>
+                        <li>Advanced risk assessment</li>
+                        <li>Tailored investment strategies</li>
+                        <li>Priority customer support</li>
+                        <li>Access to exclusive market insights</li>
+                        <li>Potential for higher returns</li>
+                        <li>Tax optimization services</li>
+                        <li>Investment research reports</li>
+                        <li>Advanced order types</li>
+                        <li>Advanced liquidity options</li>
+                        
+                    </ul>
+                    <br>
+                    <br>
+                    <a href="https://zexpaid.online/apps/register" class="button-filled">Start Now</a>
+                </div>
+            </div>
+            <!------------------------------------------------------->
+
+            
+        </div>
+    </div>
+</section>
+            <section class=" bg-black text-white my-20">
+                <div class=" max-w-screen-xl p-5 mx-auto lg:py-16">
+                    <div class="flex flex-col items-center justify-between">
+                        <div class="mb-10">
+                            <h2 class=" text-4xl text-center font-bold font-hero text-light-inverse">We are Invested in Your <span class="text-primary-light">Success</span> 
+                            </h2>
+                            <h5 class="text-lg text-center text-light-inverse">Contact us today to see how we can help
+                                you achieve your goals</h5>
+                        </div>
+                        <a href="contact-us.html" class="flex button-filled items-center mt-8 md:mt-0">
+                            <span class=" mr-2 font-bold">Contact us here</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"></path>
+                            </svg>
+
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            
+        </main>
+
+<style>
+.currency-tab { color:#6b7280; font-weight:600 }
+.currency-tab.active { background:#fff; color:#667eea }
+
+.crypto-item { padding:12px; transition:.3s }
+.crypto-item:hover { background:#1f2937 }
+
+.price-up { color:#22c55e }
+.price-down { color:#ef4444 }
+</style>
+
+        
+        <!--FOOTER-->
+        
+<footer class=" bg-darkest-inverse text-sm">
+    <div class="mx-auto max-w-7xl p-3 md:p-10">
+        <div class="flex flex-col lg:flex-row lg:space-x-4 space-y-5">
+            <div class="p-3 text-white lg:w-1/4">
+                
+
+                <a href="index-2.html" class=" lg:pr-8 w-40 flex flex-row items-center">
+                    <img style="width: 2.7rem; height: 2.7rem; border-radius: 50%;" src="img/zexpaid.logo.png" alt="">
+                    <h2 style="width: fit-content; min-width: 200px; margin-left: 10px;" class="text-4xl font-bold text-light-inverse">Zex<span class="text-primary-light">Paid</span></h2>
+                </a>
+                <br>
+
+                <p class=" text-sm leading-relaxed text-light-inverse">
+                    We offer Global commodity brokerage services, managed futures consultation, direct access
+                    trading, and trading system execution services to individuals, corporations and industry
+                    professionals.
+                </p>
+            </div>
+
+            <div class="p-3 text-light-inverse lg:w-1/4 flex flex-col lg:items-center">
+                <div class="CryptoPanicWidget" data-ready="1" style="background-color: rgb(36, 47, 59);"><div class="CryptoPanicWidget-content"><a class="CryptoPanicWidget-header" href="https://cryptopanic.com/?utm_source=widgets&amp;utm_medium=news_widget&amp;utm_campaign=wealthelite.com" target="_blank" style="background-color: rgb(20, 184, 166); color: var(--light-inverse);">Latest News<img class="CryptoPanicWidget-header-logo" src="index_files/cryptopanic-logo-wolf-only.svg" width="25" height="25"></a><div class="CryptoPanicWidget-news" style="color: rgb(51, 51, 51); height: 200px;"><div class="CryptoPanicWidget-news-item"><a class="CryptoPanicWidget-news-item-link" href="https://cryptopanic.com/news/18957785/Charles-Hoskinson-Fires-Back-at-Critics-Defends-Cardano-Ecosystem?utm_source=widgets&amp;utm_medium=news_widget&amp;utm_campaign=wealthelite.com" target="_blank" style="color: var(--light-inverse);">Charles Hoskinson Fires Back at Critics, Defends Cardano Ecosystem</a><div class="CryptoPanicWidget-news-date">2 hours ago | coinedition</div></div><div class="CryptoPanicWidget-news-item"><a class="CryptoPanicWidget-news-item-link" href="https://cryptopanic.com/news/18957682/All-Hell-Could-Bullishly-Break-Lose-For-XRP-As-Pro-Ripple-Attorney-Sees-An-18-Chance-of-SEC-Settlement?utm_source=widgets&amp;utm_medium=news_widget&amp;utm_campaign=wealthelite.com" target="_blank" style="color: var(--light-inverse);">All Hell Could ‘Bullishly’ Break Lose For XRP As Pro-Ripple Attorney Sees An 18% Chance of SEC Settlement</a><div class="CryptoPanicWidget-news-date">3 hours ago | ZyCrypto</div></div><div class="CryptoPanicWidget-news-item"><a class="CryptoPanicWidget-news-item-link" href="https://cryptopanic.com/news/18957442/Cardano-Founder-Says-SBF-Getting-a-Free-Pass-From-the-Media-Shows-the-Levels-of-Corruption?utm_source=widgets&amp;utm_medium=news_widget&amp;utm_campaign=wealthelite.com" target="_blank" style="color: var(--light-inverse);">Cardano Founder Says SBF Getting a Free Pass From the Media Shows the Levels of Corruption</a><div class="CryptoPanicWidget-news-date">5 hours ago | Feed - Cryptopotato.Com</div></div><div class="CryptoPanicWidget-news-item"><a class="CryptoPanicWidget-news-item-link" href="https://cryptopanic.com/news/18957437/Cardano-Founder-Claims-Elite-Circles-Shield-FTX-Founder-Bankman-Fried?utm_source=widgets&amp;utm_medium=news_widget&amp;utm_campaign=wealthelite.com" target="_blank" style="color: var(--light-inverse);">Cardano Founder Claims Elite Circles Shield FTX Founder Bankman-Fried</a><div class="CryptoPanicWidget-news-date">5 hours ago | Bitcoinist</div></div><div class="CryptoPanicWidget-news-item"><a class="CryptoPanicWidget-news-item-link" href="https://cryptopanic.com/news/18957311/Solana-Institutional-Inflows-Hit-2022-High?utm_source=widgets&amp;utm_medium=news_widget&amp;utm_campaign=wealthelite.com" target="_blank" style="color: var(--light-inverse);">Solana Institutional Inflows Hit 2022 High</a><div class="CryptoPanicWidget-news-date">6 hours ago | CryptoBriefing</div></div></div></div></div>
+                <script src="index_files/widgets.min.js.download"></script>
+            </div>
+
+            <div class="p-3 text-light-inverse lg:w-1/4 flex flex-col lg:items-center">
+                <div class="uppercase text-2xl text-light-inverse font-bold font-hero mb-5">Live Coin Rates</div>
+       <div id="crypto-price-widget" class="w-full rounded-xl overflow-hidden shadow-lg" style="background:#111827">
+
+    <!-- Header -->
+    <div class="text-center p-4 text-white" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+        <h3 class="text-lg font-bold">Live Crypto Prices</h3>
+        <p class="text-xs opacity-80" id="lastUpdate">Loading...</p>
+        <button onclick="fetchPrices()" class="mt-2 px-4 py-1 rounded-full text-sm font-semibold bg-white text-indigo-600">
+            Refresh
+        </button>
+    </div>
+
+    <!-- Currency Tabs -->
+    <div class="flex text-center text-sm bg-gray-100">
+        <button class="flex-1 py-2 currency-tab active" data-currency="usd" onclick="changeCurrency('usd')">USD</button>
+        <button class="flex-1 py-2 currency-tab" data-currency="eur" onclick="changeCurrency('eur')">EUR</button>
+        <button class="flex-1 py-2 currency-tab" data-currency="gbp" onclick="changeCurrency('gbp')">GBP</button>
+        <button class="flex-1 py-2 currency-tab" data-currency="jpy" onclick="changeCurrency('jpy')">JPY</button>
+    </div>
+
+    <!-- Loading -->
+    <div id="loadingState" class="text-center p-6 text-gray-400">
+        Loading prices...
+    </div>
+
+    <!-- Prices -->
+    <div id="cryptoList" class="divide-y divide-gray-700 hidden"></div>
+
+</div>
+
+
+            <div class="p-3 text-light-inverse lg:w-1/4">
+                <div class="uppercase text-2xl text-light-inverse font-bold font-hero mb-5">Contact Us</div>
+                <ul class="space-y-4">
+                    <li>
+                        <div class="flex items-start">
+                            <div class="mr-3 text-primary-light">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+
+                            <h3 class=" lowercase">Phoenix. Arizona United States.
+                            </h3>
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="flex items-center">
+                            <div class="mr-3 text-primary-light">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="#1939c5" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                            </div>
+
+                            <h3 class=" lowercase">+1 (848) 360-2772</h3>
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="flex items-center">
+                            <div class="mr-3 text-primary-light">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M14.243 5.757a6 6 0 10-.986 9.284 1 1 0 111.087 1.678A8 8 0 1118 10a3 3 0 01-4.8 2.401A4 4 0 1114 10a1 1 0 102 0c0-1.537-.586-3.07-1.757-4.243zM12 10a2 2 0 10-4 0 2 2 0 004 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+
+                            <h3 class="">info@zexpaid.com</h3>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <br><br><br><br>
+
+        <div class=" mt-10 p-3">
+            <div class="pb-5 text-light-inverse">
+                <h4>
+                    <a href="https://opencorporates.com/companies/us_ny/3605265" target="_blank" noreferrer="" noopener="" class=" text-blue-600">Registered Office Address. </a>Click to view
+                    registration details
+                </h4>
+            </div>
+            <h4 class="text-sm text-light-inverse"><span class="font-bold font-hero">Risk
+                    Warning</span>:
+                Contracts for Difference (‘CFDs’) are complex financial
+                products that are traded on margin. Trading CFDs carries a high level of risk since leverage can
+                work both to your advantage and disadvantage. As a result, CFDs may not be suitable for all
+                investors because you may lose all your invested capital. You should not risk more than you are
+                prepared to lose. Before deciding to trade, you need to ensure that you understand the risks
+                involved taking into account your investment objectives and level of experience. All information
+                on this website is not directed toward soliciting citizens or residents of the United States,
+                United Kingdom, Japan or any other jurisdiction that would be contrary to local law or
+                regulation. Past performance of CFDs is not a reliable indicator of future results. Most CFDs
+                have no set maturity date. Hence, a CFD position matures on the date you choose to close an
+                existing open position.</h4>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+let currentCurrency = 'usd';
+let priceData = {};
+
+const cryptos = [
+    { id: 'bitcoin', symbol: 'BTC', name: 'Bitcoin' },
+    { id: 'ethereum', symbol: 'ETH', name: 'Ethereum' },
+    { id: 'litecoin', symbol: 'LTC', name: 'Litecoin' },
+    { id: 'monero', symbol: 'XMR', name: 'Monero' }
+];
+
+const currencySymbols = { usd:'$', eur:'€', gbp:'£', jpy:'¥' };
+
+function fetchPrices() {
+    fetch('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,litecoin,monero&vs_currencies=usd,eur,gbp,jpy&include_24hr_change=true')
+    .then(r => r.json())
+    .then(data => {
+        priceData = data;
+        updateDisplay();
+        document.getElementById('loadingState').classList.add('hidden');
+        document.getElementById('cryptoList').classList.remove('hidden');
+        document.getElementById('lastUpdate').innerText = 'Updated: ' + new Date().toLocaleTimeString();
+    });
+}
+
+function updateDisplay() {
+    let html = '';
+    cryptos.forEach(c => {
+        const d = priceData[c.id];
+        if(!d) return;
+
+        const price = d[currentCurrency];
+        const change = d[currentCurrency + '_24h_change'];
+        const up = change >= 0;
+
+        html += `
+        <div class="crypto-item flex justify-between items-center text-white">
+            <div>
+                <div class="font-semibold">${c.name}</div>
+                <div class="text-xs text-gray-400">${c.symbol}</div>
+            </div>
+            <div class="text-right">
+                <div class="font-bold">${currencySymbols[currentCurrency]}${price.toLocaleString()}</div>
+                <div class="text-xs ${up ? 'price-up' : 'price-down'}">
+                    ${up ? '▲' : '▼'} ${change.toFixed(2)}%
+                </div>
+            </div>
+        </div>`;
+    });
+    document.getElementById('cryptoList').innerHTML = html;
+}
+
+function changeCurrency(cur){
+    currentCurrency = cur;
+    document.querySelectorAll('.currency-tab').forEach(t => t.classList.remove('active'));
+    document.querySelector(`[data-currency="${cur}"]`).classList.add('active');
+    updateDisplay();
+}
+
+fetchPrices();
+setInterval(fetchPrices, 60000);
+</script>
+
+
+
+
+
+        <div class="ticker fixed bottom-0 w-full z-50">
+            <div style="height:62px; background-color: #ffffff; overflow:hidden; box-sizing: border-box;border-radius: 0px; text-align: right; line-height:14px; block-size:36px; font-size: 12px; font-feature-settings: normal; text-size-adjust: 100%; padding:1px;padding: 0px; margin: 0px; width: 100%;">
+                <div style="height:40px; padding:0px; margin:0px; width: 100%;"><iframe src="index_files/widget.html" width="100%" height="36px" scrolling="auto" marginwidth="0" marginheight="0" frameborder="0" border="0" style="border:0;margin:0;padding:0;"></iframe></div>
+
+            </div>
+        </div>
+    </div>
+
+<script>
+(function() {
+    // List of widget IDs or classes you want to remove
+    const selectors = [
+        "#hi3foemojca1696891324090", // Smartsupp/chat
+        ".widget-visible",           // generic widget
+        ".crypto-item",              // crypto items
+        ".currency-tab",             // crypto tabs
+        "#crypto-widget"             // example crypto container
+    ];
+
+    function removeWidgets() {
+        selectors.forEach(sel => {
+            document.querySelectorAll(sel).forEach(el => el.remove());
+        });
+    }
+
+    // Run immediately
+    removeWidgets();
+
+    // Observe DOM for any new widgets
+    const observer = new MutationObserver((mutations) => {
+        removeWidgets();
+    });
+
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+
+    // Also disable Smartsupp if loaded
+    if (window._smartsupp) window._smartsupp = null;
+
+})();
+</script>
+
+
+<script>
+(function () {
+
+    function killCoinlib() {
+        // Remove Coinlib iframes
+        document.querySelectorAll('iframe[src*="coinlib.io"]').forEach(el => el.remove());
+
+        // Remove Coinlib links
+        document.querySelectorAll('a[href*="coinlib.io"]').forEach(el => el.remove());
+
+        // Remove common widget containers
+        document.querySelectorAll(
+            '[class*="coinlib"], [id*="coinlib"], .crypto-item, .currency-tab'
+        ).forEach(el => el.remove());
+    }
+
+    // Run immediately
+    killCoinlib();
+
+    // Keep watching (Coinlib reinjects itself)
+    const observer = new MutationObserver(killCoinlib);
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+
+})();
+</script>
+
+<!--
+<script type="text/javascript">
+var _smartsupp = _smartsupp || {};
+_smartsupp.key = 'YOUR_KEY';
+window.smartsupp||(function(d) {
+  var s,c,o=smartsupp=function(){ o._.push(arguments)};o._=[];
+  s=d.getElementsByTagName('script')[0];c=d.createElement('script');
+  c.type='text/javascript';c.charset='utf-8';c.async=true;
+  c.src='../www.smartsuppchat.com/loaderd41d.js?';s.parentNode.insertBefore(c,s);
+})(document);
+</script>
+
+<script async="" charset="UTF-8" src="index_files/en.js.download"></script>
+-->
+
+<!-- Mirrored from Zexcoinltd.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 11 May 2024 06:35:33 GMT -->
+</html>

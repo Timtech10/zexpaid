@@ -1,0 +1,6 @@
+royal-education.sql
+zexpaids_zexpaid.sql
+temp/
+node_modules/
+vendor/
+.envgit status

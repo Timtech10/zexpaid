@@ -1,0 +1,234 @@
+/******/ (() => { // webpackBootstrap
+var __webpack_exports__ = {};
+/*!***********************************!*\
+  !*** ./resources/guest/js/app.js ***!
+  \***********************************/
+// function validateInputs(fieldset) {
+//     let inputs = fieldset.querySelectorAll("input, select");
+//     // console.log(inputs)
+//     let validated = 1;
+//     Array.from(inputs).forEach(input => {
+//         // console.log(input.name);
+//         if (input.value == "" || input.value == null) {
+//             input.classList.add("is-invalid");
+//             validated *= 0;
+//         } else if (input.name == "first_name") {
+//             if (input.value.length < 2) {
+//                 setErrorFor(input, "too short!");
+//             } else {
+//                 setSuccessFor(input);
+//             }
+//         } else if (input.name == "last_name") {
+//             if (input.value.length < 2) {
+//                 setErrorFor(input, "too short!");
+//             } else {
+//                 setSuccessFor(input);
+//             }
+//         } else if (input.name == "email") {
+//             if (input.value.length < 2) {
+//                 setErrorFor(input, "too short!");
+//             } else if (validateEmail(input.value)) {
+//                 setSuccessFor(input);
+//             } else if (!validateEmail(input.value)) {
+//                 setErrorFor(input, "invalid email format");
+//             }
+//         } else if (input.name == "password_confirmation") {
+//             if (input.value.length < 8) {
+//                 setErrorFor(input, "too short!");
+//             } else if (comparePasswords(input.value)) {
+//                 setSuccessFor(input);
+//             } else if (!comparePasswords(input.value)) {
+//                 setErrorFor(input, "passwords do not match");
+//             }
+//         } else if (input.name == "password") {
+//             if (input.value.length < 8) {
+//                 setErrorFor(input, "too short!");
+//             } else if (validatePassword(input.value)) {
+//                 setSuccessFor(input);
+//             } else if (!validatePassword(input.value)) {
+//                 setErrorFor(
+//                     input,
+//                     "must contain at least an uppercase letter, lowercase letter and a number"
+//                 );
+//             }
+//         } else if (input.name == "security-question") {
+//             if (input.value == "" || input.value == null) {
+//                 // console.log('error')
+//                 setErrorFor(input, "please select a security question");
+//             } else if (input.value) {
+//                 setSuccessFor(input);
+//             }
+//         } else if (input.name == "security-answer") {
+//             if (input.value.length < 1) {
+//                 setErrorFor(input, "please type an answer");
+//             } else {
+//                 setSuccessFor(input);
+//             }
+//         } else if (input.name == "phone") {
+//             if (!validatePhone(input.value)) {
+//                 setErrorFor(input, "invalid phone number!");
+//             } else {
+//                 setSuccessFor(input);
+//             }
+//         } else if (input.name == "marital") {
+//             if (input.value == "" || input.value == null) {
+//                 // console.log('error')
+//                 setErrorFor(input, "please select a marital status");
+//             } else if (input.value) {
+//                 setSuccessFor(input);
+//             }
+//         } else if (input.name == "address") {
+//             if (!validateAddress(input.value)) {
+//                 setErrorFor(input, "invalid address format");
+//             } else {
+//                 setSuccessFor(input);
+//             }
+//         } else if (input.name == "country") {
+//             if (input.value.length < 2) {
+//                 setErrorFor(input, "invalid valid country name");
+//             } else {
+//                 setSuccessFor(input);
+//             }
+//         } else if (input.name == "postal-code") {
+//             if (input.value.length < 2) {
+//                 setErrorFor(input, "invalid postal code!");
+//             } else {
+//                 setSuccessFor(input);
+//             }
+//         }
+//         // else if (input.name == "bitcoin-address") {
+//         //     if (input.value.length > 30) {
+//         //         setErrorFor(input, "invalid bitcoin address!");
+//         //     } else {
+//         //         setSuccessFor(input);
+//         //     }
+//         // }
+//         else if (input.name == "income") {
+//             if (!validateMoney(input.value)) {
+//                 setErrorFor(input, "invalid amount");
+//             } else {
+//                 setSuccessFor(input);
+//             }
+//         }
+//     });
+//     function validateMoney(money) {
+//         const re = /^[0-9]*$/;
+//         return re.test(money);
+//     }
+//     function validateAddress(address) {
+//         const re = /^[#.0-9a-zA-Z\s,-]+$/;
+//         return re.test(address);
+//     }
+//     function validatePhone(phone) {
+//         const re = /^[\+]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}$/im;
+//         return re.test(phone);
+//     }
+//     function comparePasswords(password) {
+//         return password == document.getElementById("password").value;
+//     }
+//     function validatePassword(password) {
+//         const re = new RegExp(
+//             "^((?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]))(?=.{9,})"
+//         );
+//         return re.test(password);
+//     }
+//     function validateEmail(email) {
+//         const re = /^(([^<>()[\]\\.,;:\s@\"]+(\.[^<>()[\]\\.,;:\s@\"]+)*)|(\".+\"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+//         return re.test(email);
+//     }
+//     function setErrorFor(input, message) {
+//         let errorInput = input.parentNode.getElementsByClassName(
+//             "invalid-feedback"
+//         )[0];
+//         errorInput.textContent = message;
+//         input.classList.remove("is-valid");
+//         input.classList.add("is-invalid");
+//         validated *= 0;
+//     }
+//     function setSuccessFor(input) {
+//         input.classList.remove("is-invalid");
+//         input.classList.add("is-valid");
+//         validated *= 1;
+//     }
+//     return validated;
+// }
+// document.querySelectorAll('form input').keydown(function (e) {
+//     if (e.keyCode == 13) {
+//         e.preventDefault();
+//         return false;
+//     }
+// });
+window.addEventListener("load", function () {
+  var loader = document.querySelector(".preloader");
+  setTimeout(function () {
+    loader.classList.add("load-finish");
+  }, 1000);
+});
+window.addEventListener("keydown", function (e) {
+  if (e.keyIdentifier == "U+000A" || e.keyIdentifier == "Enter" || e.keyCode == 13) {
+    e.preventDefault();
+    return false;
+  }
+}, true);
+
+function toggleFieldsets() {
+  var fieldsets = document.querySelectorAll("fieldset");
+  var nexts = document.querySelectorAll("fieldset .next");
+  var previouses = document.querySelectorAll("fieldset .previous");
+  var submitButton = document.querySelector("fieldset .submit");
+  var progress = document.getElementById("progress");
+
+  if (submitButton) {
+    submitButton.addEventListener("click", function (e) {
+      var currentFieldset = e.target.closest("fieldset");
+
+      if (validateInputs(currentFieldset)) {
+        return;
+      } else {
+        e.preventDefault();
+      }
+    });
+  }
+
+  nexts.forEach(function (button) {
+    button.addEventListener("click", function () {
+      var currentFieldset = button.closest("fieldset");
+      var nextFieldset = currentFieldset.nextElementSibling; // if (validateInputs(currentFieldset)) {
+
+      currentFieldset.style.right = "200%";
+      nextFieldset.style.right = "0";
+    });
+  });
+  previouses.forEach(function (button) {
+    button.addEventListener("click", function () {
+      var currentFieldset = button.closest("fieldset");
+      var previousFieldset = currentFieldset.previousElementSibling; // console.log(previousFieldset)
+
+      currentFieldset.style.right = "-200%";
+      previousFieldset.style.right = "0";
+    });
+  });
+}
+
+toggleFieldsets(); // function scrollToggle() {
+//     window.addEventListener("scroll", function() {
+//         let header = this.document.querySelector("#staticHeader")
+//         header.classList.toggle("stickyheader", window.scrollY > 200)
+//     })
+// }
+// scrollToggle()
+
+function scrollAnimations() {
+  ScrollOut({
+    once: true,
+    threshold: 0.7
+  });
+  ScrollOut({
+    targets: ".sticky-header",
+    offset: 400
+  });
+}
+
+scrollAnimations();
+/******/ })()
+;

@@ -1,0 +1,221 @@
+  <!DOCTYPE html>
+  <html>
+  
+<!-- Mirrored from Zexcoinltd.com/apps/client/pages_client_index by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 11 May 2024 06:38:33 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=utf-8" />
+  
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Zexpaid LTD</title>
+        <!-- Tell the browser to be responsive to screen width -->
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- overlayScrollbars -->
+        <link rel="stylesheet" href="plugins/overlayScrollbars/css/OverlayScrollbars.min.css">
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="plugins/fontawesome-free/css/all.min.css">
+        <!-- Ionicons -->
+        <link rel="stylesheet" href="../../../code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">
+        <!-- icheck bootstrap -->
+        <link rel="stylesheet" href="plugins/icheck-bootstrap/icheck-bootstrap.min.css">
+        <!-- Theme style -->
+        <link rel="stylesheet" href="dist/css/adminlte.min.css">
+        <!-- Google Font: Source Sans Pro -->
+        <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700" rel="stylesheet">
+        <!--Data tables css-->
+        <link rel="stylesheet" href="plugins/datatables-bs4/css/dataTables.bootstrap4.css">
+        <!--load swal js -->
+        <script src="dist/js/swal.js"></script>
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" sizes="16x16" href="../../assets/img/logo.jpg">
+        <!-- Data Tables CSS -->
+        <link rel="stylesheet" type="text/css" href="plugins/datatable/custom_dt_html5.css">
+        
+        <script type="text/javascript" src="../../../translate.google.com/translate_a/elementa0d8.js?cb=googleTranslateElementInit"></script>
+        
+<style>
+.translator-container{
+    width: 100%;
+    padding: 5px 5px;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.translator-title{
+    font-size: 12px;
+    color: #212121;
+    font-weight: bold;
+    margin-right: 20px;
+}
+#google_translate_element{
+    display: block;
+    height: fit-content;
+    padding: 0;
+}
+
+#google_translate_element select{
+   background-color: #E5E5E5;
+   color: #353535;
+   border: none;
+   outline: none;
+   border-radius: 3px;
+   padding: 6px 8px;
+}
+
+.goog-logo-link{
+    display: none !important;
+}
+.goog-te-gadget{
+    color:transparent !important;
+}
+.goog-te-gadget a, goog-te-gadget img{
+    display: none;
+}
+
+.goog-te-banner-frame, iframe{
+    display: none;
+}
+#goog-gt-tt, .goog-te-balloon-frame
+{
+    display: none !important;
+}
+.goog-text-highlight 
+{ 
+    background: none !important;
+    box-shadow: none !important;
+}
+</style>
+
+        <!--Inject SWAL-->
+        
+                        <script>
+            function getiBankAccs(val)
+
+            {
+                $.ajax({
+                    //get account rates
+                    type: "POST",
+                    url: "pages_ajax.php",
+                    data: 'iBankAccountType=' + val,
+                    success: function(data) {
+                        //alert(data);
+                        $('#AccountRates').val(data);
+                    }
+                });
+
+                $.ajax({
+                    //get account transferable name
+                    type: "POST",
+                    url: "pages_ajax.php",
+                    data: 'iBankAccNumber=' + val,
+                    success: function(data) {
+                        //alert(data);
+                        $('#ReceivingAcc').val(data);
+                    }
+                });
+
+                $.ajax({
+                    //get account transferable holder | owner
+                    type: "POST",
+                    url: "pages_ajax.php",
+                    data: 'iBankAccHolder=' + val,
+                    success: function(data) {
+                        //alert(data);
+                        $('#AccountHolder').val(data);
+                    }
+                });
+            }
+        </script>
+
+    </head>
+  <body class="hold-transition login-page">
+    <div class="login-box">
+      <div class="login-logo">
+        <p style="font-size: 28px; font-weight: 600;">Zexpaid LTD</p>
+      </div><!-- Log on to codeastro.com for more projects! -->
+      <!-- /.login-logo -->
+      <div class="card">
+        <div class="card-body login-card-body">
+            <div class="translator-container">
+                <div class="translator-title">Choose language:</div>
+                <div id="google_translate_element"></div>
+            </div>
+
+
+          <!--Translator Script-->
+          <script type="text/javascript">
+              function googleTranslateElementInit() {
+                 new google.translate.TranslateElement({pageLanguage: 'en'}, 'google_translate_element');
+              }
+          </script>
+          <p class="login-box-msg">Log In To Your Account</p>
+
+          <form method="post">
+            <div class="input-group mb-3">
+              <input type="email" name="email" class="form-control" placeholder="Email">
+              <div class="input-group-append">
+                <div class="input-group-text">
+                  <span class="fas fa-envelope"></span>
+                </div>
+              </div>
+            </div>
+            <div class="input-group mb-3">
+              <input type="password" id="password" name="password" class="form-control" placeholder="Password">
+              <div class="input-group-append">
+                <div id="password" onclick="hideShowPass(event)" class="hide-password-toggle input-group-text">
+                  <span class="fas fa-lock"></span>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-bottom: 30px !important;" class="icheck-primary">
+              <a href="pages_reset_pwd.html">Forgot your password?</a>
+            </div>
+
+            <div class="row">
+              <div class="col-4">
+                <p class="mb-0">
+                  <a href="pages_client_signup.html" class="text-center btn btn-block">Sign up</a>
+                </p>
+              </div>
+              <!-- /.col -->
+              <div class="col-8">
+                <button type="submit" name="login" class="btn btn-success btn-block">Log In</button>
+              </div>
+              <!-- /.col -->
+            </div>
+            
+          </form>
+
+
+          <!-- /.social-auth-links -->
+
+          <!-- <p class="mb-1">
+            <a href="pages_reset_pwd.php">I forgot my password</a>
+          </p> -->
+
+
+          
+
+        </div>
+        <!-- /.login-card-body -->
+      </div>
+    </div>
+    <!-- /.login-box -->
+
+    <!-- jQuery -->
+    <script src="plugins/jquery/jquery.min.js"></script>
+    <!-- Bootstrap 4 -->
+    <script src="plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- AdminLTE App -->
+    <script src="dist/js/adminlte.min.js"></script>
+    <!-- Login JS -->
+    <script src="dist/js/login.js"></script>
+
+  </body>
+
+  
+<!-- Mirrored from Zexcoinltd.com/apps/client/pages_client_index by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 11 May 2024 06:38:40 GMT -->
+</html>

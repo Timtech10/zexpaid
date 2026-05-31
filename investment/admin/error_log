@@ -1,0 +1,125 @@
+[29-Jul-2025 08:08:18 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[29-Jul-2025 08:08:18 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[29-Jul-2025 08:08:18 UTC] PHP Warning:  include(): Failed opening './config.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[29-Jul-2025 08:08:18 UTC] PHP Warning:  Undefined variable $conn in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[29-Jul-2025 08:08:18 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/zexpaids/public_html/investment/admin/deleteuser.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[26-Aug-2025 21:38:31 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[26-Aug-2025 21:38:31 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[26-Aug-2025 21:38:31 UTC] PHP Warning:  include(): Failed opening './config.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[26-Aug-2025 21:38:31 UTC] PHP Warning:  Undefined variable $conn in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[26-Aug-2025 21:38:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/zexpaids/public_html/investment/admin/deleteuser.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[26-Aug-2025 21:38:36 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[26-Aug-2025 21:38:36 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[26-Aug-2025 21:38:36 UTC] PHP Warning:  include(): Failed opening './config.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[26-Aug-2025 21:38:36 UTC] PHP Warning:  Undefined variable $conn in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[26-Aug-2025 21:38:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/zexpaids/public_html/investment/admin/deleteuser.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[26-Aug-2025 21:38:44 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[26-Aug-2025 21:38:44 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[26-Aug-2025 21:38:44 UTC] PHP Warning:  include(): Failed opening './config.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[26-Aug-2025 21:38:44 UTC] PHP Warning:  Undefined variable $conn in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[26-Aug-2025 21:38:44 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/zexpaids/public_html/investment/admin/deleteuser.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[26-Aug-2025 21:38:54 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[26-Aug-2025 21:38:54 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[26-Aug-2025 21:38:54 UTC] PHP Warning:  include(): Failed opening './config.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[26-Aug-2025 21:38:54 UTC] PHP Warning:  Undefined variable $conn in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[26-Aug-2025 21:38:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/zexpaids/public_html/investment/admin/deleteuser.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[22-Oct-2025 23:37:47 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[22-Oct-2025 23:37:47 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[22-Oct-2025 23:37:47 UTC] PHP Warning:  include(): Failed opening './config.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[22-Oct-2025 23:37:47 UTC] PHP Warning:  Undefined variable $conn in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[22-Oct-2025 23:37:47 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/zexpaids/public_html/investment/admin/deleteuser.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[15-Jan-2026 07:15:08 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[15-Jan-2026 07:15:08 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[15-Jan-2026 07:15:08 UTC] PHP Warning:  include(): Failed opening './config.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[15-Jan-2026 07:15:08 UTC] PHP Warning:  Undefined variable $conn in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[15-Jan-2026 07:15:08 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/zexpaids/public_html/investment/admin/deleteuser.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[15-Jan-2026 10:45:50 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[15-Jan-2026 10:45:50 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[15-Jan-2026 10:45:50 UTC] PHP Warning:  include(): Failed opening './config.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[15-Jan-2026 10:45:50 UTC] PHP Warning:  Undefined variable $conn in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[15-Jan-2026 10:45:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/zexpaids/public_html/investment/admin/deleteuser.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[15-Jan-2026 10:46:16 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[15-Jan-2026 10:46:16 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[15-Jan-2026 10:46:16 UTC] PHP Warning:  include(): Failed opening './config.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[15-Jan-2026 10:46:16 UTC] PHP Warning:  Undefined variable $conn in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[15-Jan-2026 10:46:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/zexpaids/public_html/investment/admin/deleteuser.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[15-Jan-2026 10:46:26 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[15-Jan-2026 10:46:26 UTC] PHP Warning:  include(./config.php): Failed to open stream: No such file or directory in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[15-Jan-2026 10:46:26 UTC] PHP Warning:  include(): Failed opening './config.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 2
+[15-Jan-2026 10:46:26 UTC] PHP Warning:  Undefined variable $conn in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[15-Jan-2026 10:46:26 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/zexpaids/public_html/investment/admin/deleteuser.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/deleteuser.php on line 10
+[15-Jan-2026 10:51:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`zexpaids_zexpaid`.`audit_log`, CONSTRAINT `audit_log_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in /home/zexpaids/public_html/investment/admin/fetch_user.php:13
+Stack trace:
+#0 /home/zexpaids/public_html/investment/admin/fetch_user.php(13): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/fetch_user.php on line 13
+[15-Jan-2026 10:51:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`zexpaids_zexpaid`.`audit_log`, CONSTRAINT `audit_log_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in /home/zexpaids/public_html/investment/admin/fetch_user.php:13
+Stack trace:
+#0 /home/zexpaids/public_html/investment/admin/fetch_user.php(13): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/fetch_user.php on line 13
+[06-May-2026 12:44:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Data truncated for column 'status' at row 1 in /home/zexpaids/public_html/investment/admin/fetch_deposits.php:33
+Stack trace:
+#0 /home/zexpaids/public_html/investment/admin/fetch_deposits.php(33): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/fetch_deposits.php on line 33
+[06-May-2026 12:45:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Data truncated for column 'status' at row 1 in /home/zexpaids/public_html/investment/admin/fetch_deposits.php:33
+Stack trace:
+#0 /home/zexpaids/public_html/investment/admin/fetch_deposits.php(33): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/fetch_deposits.php on line 33
+[06-May-2026 12:45:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Data truncated for column 'status' at row 1 in /home/zexpaids/public_html/investment/admin/fetch_deposits.php:33
+Stack trace:
+#0 /home/zexpaids/public_html/investment/admin/fetch_deposits.php(33): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/fetch_deposits.php on line 33
+[06-May-2026 12:45:21 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Data truncated for column 'status' at row 1 in /home/zexpaids/public_html/investment/admin/fetch_deposits.php:33
+Stack trace:
+#0 /home/zexpaids/public_html/investment/admin/fetch_deposits.php(33): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/fetch_deposits.php on line 33
+[06-May-2026 12:57:21 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Data truncated for column 'status' at row 1 in /home/zexpaids/public_html/investment/admin/fetch_withdrawals.php:37
+Stack trace:
+#0 /home/zexpaids/public_html/investment/admin/fetch_withdrawals.php(37): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/fetch_withdrawals.php on line 37
+[06-May-2026 20:39:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Data truncated for column 'status' at row 1 in /home/zexpaids/public_html/investment/admin/fetch_deposits.php:33
+Stack trace:
+#0 /home/zexpaids/public_html/investment/admin/fetch_deposits.php(33): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/fetch_deposits.php on line 33
+[06-May-2026 20:52:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Data truncated for column 'status' at row 1 in /home/zexpaids/public_html/investment/admin/fetch_withdrawals.php:37
+Stack trace:
+#0 /home/zexpaids/public_html/investment/admin/fetch_withdrawals.php(37): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/zexpaids/public_html/investment/admin/fetch_withdrawals.php on line 37
